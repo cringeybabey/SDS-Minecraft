@@ -22,10 +22,14 @@ horses will not wander too far from the position you got off them, even if you d
 
 minecarts and ladders are faster
 
+sealed spaces trap heat
+
 ## TODO
 
 - come back to iris and fab optimized config for it because it's being weird
 
 - test and configure droplet sounds
 
-- todo: craftable saddles, recraftable slabs, faster obsidian mining, faster cobweb mining, craftable cobwebs
+- craftable saddles, recraftable slabs, faster obsidian mining, faster cobweb mining, craftable cobwebs
+
+- rebalance creaking, skeleton, zombie
