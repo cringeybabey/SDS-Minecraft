@@ -20,6 +20,8 @@ look at a horse with a carrot out to see its stats
 
 horses will not wander too far from the position you got off them, even if you don't tie them to a fence
 
+minecarts, horses, and ladders are faster
+
 ## TODO
 
 - come back to iris and fab optimized config for it because it's being weird

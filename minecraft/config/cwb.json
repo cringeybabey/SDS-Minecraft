@@ -1,1 +1,13 @@
-{"preferredFullscreenMode":"ON","pauseOnLostFocusDuringMultiplayer":false,"linux":{"preferredFullscreenMode":"BORDERLESS"},"macos":{"useScaledFramebuffer":false}}
+{
+  "fullscreenMode": "OFF",
+  "preferredFullscreenMode": "BORDERLESS",
+  "useDelayedFullscreen": true,
+  "useScaledFramebuffer": true,
+  "autoHideDock": false,
+  "autoHideMenuBar": false,
+  "pauseOnLostFocusDuringMultiplayer": true,
+  "linux": {
+    "exclusiveFullscreenType": "minecraft:default",
+    "borderlessFullscreenType": "linux:borderless"
+  }
+}
