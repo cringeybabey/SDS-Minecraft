@@ -1,0 +1,18 @@
+filename = 'fabric-api-0.168.0+26.3.jar'
+name = 'Fabric API'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-mc-versions = [ '26.3' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '0.168.0+26.3'
+
+[download]
+hash = '5637dc2caeb6b1c397340f8066b4ec3db442ba1b1a4801a10a8f76e9466b2fd7bae0da856fd7cc38d1f32d0b40d530e3e5b18395e4eb26f9f54c86089e771e21'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/P7dR8mSH/versions/MkVuWdxf/fabric-api-0.168.0%2B26.3.jar'
+
+[update.modrinth]
+mod-id = 'P7dR8mSH'
+version = 'MkVuWdxf'

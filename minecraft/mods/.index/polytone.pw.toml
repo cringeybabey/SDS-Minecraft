@@ -1,0 +1,18 @@
+filename = 'polytone-26.3-6.9.0-fabric.jar'
+name = 'Polytone'
+side = 'client'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-mc-versions = [ '26.3' ]
+x-prismlauncher-release-type = 'beta'
+x-prismlauncher-version-number = '26.3-6.9.0'
+
+[download]
+hash = '94a3d8b92caf8f8ad275dfdf8da274201d38e802b0af804e14d7e693cc530efa525ebf1133485c7c345f5263280d00797eee71f2557e5ca2b6e88e7a722c9f8b'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/3qAYkBMB/versions/M1v5q9id/polytone-26.3-6.9.0-fabric.jar'
+
+[update.modrinth]
+mod-id = '3qAYkBMB'
+version = 'M1v5q9id'

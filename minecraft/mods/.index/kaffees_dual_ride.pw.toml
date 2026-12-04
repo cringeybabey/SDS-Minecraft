@@ -1,0 +1,18 @@
+filename = "Kaffee's_Dual_Ride-1.2.0.jar"
+name = "Kaffee's Dual Ride"
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-mc-versions = [ '26.1', '26.1.1', '26.1.2', '26.2', '26.3' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.2.0'
+
+[download]
+hash = '7d7eeffc8926339e94d32468ed7c21b7c098eb28e052e170a1a75f44b373b923d25daad11b88ff595450d384251e39295cf70f1f117668ef8aa77c6545749bbd'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/dv1QW2PN/versions/T14PXNLz/Kaffee%27s_Dual_Ride-1.2.0.jar'
+
+[update.modrinth]
+mod-id = 'dv1QW2PN'
+version = 'T14PXNLz'

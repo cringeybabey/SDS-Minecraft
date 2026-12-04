@@ -1,0 +1,29 @@
+filename = 'controlify-4.0.0-beta.1+mc26.3-universal.jar'
+name = 'Controlify (Controller support)'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge', 'fabric' ]
+x-prismlauncher-mc-versions = [ '26.3' ]
+x-prismlauncher-release-type = 'beta'
+x-prismlauncher-version-number = '4.0.0-beta.1+mc26.3'
+
+[download]
+hash = '00aa83e37e798fd8ec24128679b8200355c8feff43978fa68a520ee1c916a3c054b990c74096828f7cd04f8f2e0a341f5009438b3cb0b6f8ca3211c34028fe31'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/DOUdJVEm/versions/zv8sBzzC/controlify-4.0.0-beta.1%2Bmc26.3-universal.jar'
+
+[update.modrinth]
+mod-id = 'DOUdJVEm'
+version = 'zv8sBzzC'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'P7dR8mSH'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '1eAoo2KR'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'mOgUt4GM'
+type = 'OPTIONAL'
