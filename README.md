@@ -14,6 +14,12 @@ you don't need an arrow in your inventory for infinity
 
 press y to open the female gender mod if you want to give your character boobs
 
+craft copper horns to call your horse
+
+look at a horse with a carrot out to see its stats
+
+horses will not wander too far from the position you got off them, even if you don't tie them to a fence
+
 ## TODO
 
 - come back to iris and fab optimized config for it because it's being weird
