@@ -1,13 +1,21 @@
 {
-    "ModSettings": {
+    "Features": {
         "highlight_foused_items": {
             "value": false
         },
         "villager_trading_enable": {
             "value": false
-        },
+        }
+    },
+    "ModSettings": {
         "for_modpack_devs": true,
-        "first_run": false
+        "first_run": false,
+        "villager_trading_enable": {
+            "value": false
+        },
+        "highlight_foused_items": {
+            "value": false
+        }
     },
     "GuiSettings": {
         "enable_profiles_ui": {
@@ -41,6 +49,23 @@
         },
         "auto_refill_enable_horbar_indicator_icons": {
             "value": false
+        }
+    },
+    "Hotkeys": {
+        "open_config_menu": {
+            "main": {
+                "keys": "DELETE"
+            }
+        },
+        "reload_custom_configs": {
+            "main": {
+                "keys": "DELETE"
+            }
+        },
+        "sort_inventory": {
+            "main": {
+                "keys": "E"
+            }
         }
     }
 }
