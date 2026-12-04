@@ -1,0 +1,105 @@
+version = 4
+
+	[common.biome]
+		MixinBiome = true
+
+	[common.block]
+		MixinBeehiveBlockEntity = true
+		MixinBlockState = true
+		MixinBlockStateBase = true
+		MixinLayeredCauldronBlock = true
+
+	[common.chunk]
+		MixinAccessorLevelChunkSection = true
+		MixinChunkAccess = true
+		MixinFallingBlock = true
+		MixinLevelChunk = true
+		MixinPalettedContainer = true
+		MixinPlayerChunkSender = true
+		MixinSimpleBitStorage = true
+		MixinZeroBitStorage = true
+
+	[common.command]
+		MixinWeatherCommand = true
+
+	[common.entity]
+		MixinEntity = true
+		MixinLivingEntity = true
+
+	[common.item]
+		MixinBoneMealItem = true
+		MixinMapItem = true
+
+	[common.level]
+		MixinAttributeTrackSampler = true
+		MixinLevel = true
+		MixinMinecraftServer = true
+		MixinServerLevel = true
+
+	[common.worldgen]
+		MixinSurfaceSystem = true
+
+[data]
+	MixinsFabricDynamicRegistryProvider = true
+	MixinsRegistriesDatapackGenerator = true
+	RegistrySetBuilderMixin = true
+	TagProviderMixin = true
+
+[game]
+	MixinBee_BeePollinateGoal = true
+	MixinBeehiveBlockEntity = true
+	MixinBreedGoal = true
+	MixinCow = true
+	MixinFishingHook = true
+
+	[mixin.client]
+		MixinClientClientLevel = true
+		MixinClientLevelChunk = true
+		MixinGameRenderer = true
+		MixinLevelRenderer = true
+		MixinLocalPlayer = true
+		MixinMinecraftClient = true
+		MixinWeatherEffectRenderer = true
+
+		[mixin.client.biome]
+			MixinBiomeColors = true
+			MixinClientBiome = true
+
+		[mixin.client.block]
+			MixinBlockColors = true
+			MixinClientBlockState = true
+
+		[mixin.client.chunk]
+			MixinModelBlockRenderer = true
+			MixinRenderChunkRegion_IMapSlice = true
+			MixinSectionCompiler = true
+
+		[mixin.client.gui]
+			MixinGui = true
+
+		[mixin.client.model]
+			MixinModelBakery = true
+			MixinModelManager = true
+			MixinTextureAtlasSprite = true
+
+			[mixin.client.model.material]
+				MixinBakedMaterial = true
+				MixinBakedQuad_MaterialInfo = true
+				MixinMaterialBaker = true
+				MixinTextureSlots = true
+
+		[mixin.client.particle]
+			MixinFallingDustParticleProvider = true
+
+		[mixin.compat.fabric_renderer_indigo]
+			MixinModelBlockRenderer = true
+
+		[mixin.compat.sodium]
+			Mixin_ColorSource = true
+			Mixin_FoliageColorSource = true
+			MixinAbstractBlockRenderContext = true
+			MixinBlockRenderer = true
+			MixinBlockRenderTask = true
+			MixinClonedChunkSection = true
+			MixinDefaultModelEmitter = true
+			MixinLevelSlice = true
