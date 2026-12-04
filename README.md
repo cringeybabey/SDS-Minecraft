@@ -27,3 +27,5 @@ minecarts and ladders are faster
 - come back to iris and fab optimized config for it because it's being weird
 
 - test and configure droplet sounds
+
+- todo: craftable saddles, recraftable slabs, faster obsidian mining, faster cobweb mining, craftable cobwebs

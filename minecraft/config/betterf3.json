@@ -1,6 +1,7 @@
 {
 	"general": {
 		"disable_mod": false,
+		"performance_optimizations": true,
 		"hide_bossbar": false,
 		"shadow_text": true,
 		"auto_start": false,
@@ -17,11 +18,12 @@
 	},
 	"modules_right": [
 		{
+			"memory_color_toggle": true,
+			"time_format": "HH:mm:ss",
 			"name": "system",
 			"name_color": 16755200,
 			"value_color": 5636095,
 			"lines": {
-				"opengl_version": false,
 				"allocation_rate": true,
 				"display": false,
 				"java_version": false,
@@ -30,6 +32,7 @@
 				"allocated_memory": true,
 				"cpu": false,
 				"gpu_utilization": true,
+				"graphics_api": true,
 				"time": true,
 				"gpu": false
 			},
@@ -47,6 +50,8 @@
 		{
 			"empty_lines": 1,
 			"name": "empty",
+			"name_color": 16777215,
+			"value_color": 16777215,
 			"lines": {
 				"nothing": true
 			},
@@ -86,6 +91,8 @@
 			"color_high": 5635925,
 			"color_med": 16777045,
 			"name": "fps",
+			"name_color": 16777215,
+			"value_color": 16777215,
 			"lines": {
 				"fps": true
 			},
@@ -110,9 +117,10 @@
 			"color_z": 5636095,
 			"name": "coords",
 			"name_color": 16733525,
+			"value_color": 16777215,
 			"lines": {
 				"chunk_coords": false,
-				"player_coords": true,
+				"player_coords": false,
 				"block_coords": false,
 				"absolute_velocity": false,
 				"velocity": false,
@@ -169,22 +177,15 @@
 			"value_color": 16777045,
 			"total_entities_color": 16755200,
 			"lines": {
-				"glares": false,
-				"rascals": false,
-				"underground_water_creature": false,
-				"ambient": false,
-				"wilderwildbutterfly": false,
-				"axolotls": false,
-				"monster": false,
-				"wilderwildfirefly": false,
-				"wilderwildjellyfish": false,
 				"entities": true,
 				"water_creature": false,
-				"wilderwildcrab": false,
-				"wilderwildtumbleweed": false,
+				"underground_water_creature": false,
+				"ambient": false,
 				"particles": true,
+				"axolotls": false,
 				"creature": false,
 				"water_ambient": false,
+				"monster": false,
 				"misc": false
 			},
 			"enabled": true
@@ -218,6 +219,8 @@
 		{
 			"empty_lines": 1,
 			"name": "empty",
+			"name_color": 16777215,
+			"value_color": 16777215,
 			"lines": {
 				"nothing": true
 			},
