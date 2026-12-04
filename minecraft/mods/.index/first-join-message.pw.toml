@@ -1,0 +1,21 @@
+filename = 'firstjoinmessage-26.3.0-3.9.jar'
+name = 'First Join Message'
+side = 'server'
+x-prismlauncher-loaders = [ 'neoforge', 'forge', 'quilt', 'fabric' ]
+x-prismlauncher-mc-versions = [ '26.3' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '26.3.0-3.9-fabric+forge+neo'
+
+[download]
+hash = '3a44e32f2232925b06c379c5c4861031fd2d4ac4bb9858cd2d1717c9d3d6d25ffc85e97029da35286cbf8e924b3cca80d670ed4d2c3d4a412a42e0b4f5d6c1a0'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/Ppny3rjF/versions/weOHGNhf/firstjoinmessage-26.3.0-3.9.jar'
+
+[update.modrinth]
+mod-id = 'Ppny3rjF'
+version = 'weOHGNhf'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'e0M1UDsY'
+type = 'REQUIRED'

@@ -1,0 +1,21 @@
+filename = 'guiclock-26.3.0-5.1.jar'
+name = 'GUI Clock'
+side = 'client'
+x-prismlauncher-loaders = [ 'neoforge', 'forge', 'quilt', 'fabric' ]
+x-prismlauncher-mc-versions = [ '26.3' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '26.3.0-5.1-fabric+forge+neo'
+
+[download]
+hash = 'a7d11323258393564581ef56dda568f43c2064f3217b038c3e9f8c28924cf9716369e6eba741f907c1aa6df6733f00d635bd43227d86e8b501221cc7b2eaad22'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/g1yXisD2/versions/I7sqgKxY/guiclock-26.3.0-5.1.jar'
+
+[update.modrinth]
+mod-id = 'g1yXisD2'
+version = 'I7sqgKxY'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'e0M1UDsY'
+type = 'REQUIRED'

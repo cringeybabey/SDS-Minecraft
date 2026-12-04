@@ -1,0 +1,21 @@
+filename = 'keepmysoiltilled-26.3.0-2.7.jar'
+name = 'Keep My Soil Tilled'
+side = 'server'
+x-prismlauncher-loaders = [ 'neoforge', 'forge', 'quilt', 'fabric' ]
+x-prismlauncher-mc-versions = [ '26.3' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '26.3.0-2.7-fabric+forge+neo'
+
+[download]
+hash = '6ad71e4305e93af2ae8a2311576e5dba5881d09b78b0108d193a16387f4c4dc834f514af313df43c440058ef4fe6a1b694bdf7bfc39b870c300133c5cc3ae9cf'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/OC5Zubbe/versions/PsZXPMw2/keepmysoiltilled-26.3.0-2.7.jar'
+
+[update.modrinth]
+mod-id = 'OC5Zubbe'
+version = 'PsZXPMw2'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'e0M1UDsY'
+type = 'REQUIRED'

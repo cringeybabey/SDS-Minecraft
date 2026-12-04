@@ -1,0 +1,21 @@
+filename = 'weakerspiderwebs-26.3.0-4.0.jar'
+name = 'Weaker Spiderwebs'
+side = 'server'
+x-prismlauncher-loaders = [ 'neoforge', 'forge', 'quilt', 'fabric' ]
+x-prismlauncher-mc-versions = [ '26.3' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '26.3.0-4.0-fabric+forge+neo'
+
+[download]
+hash = 'b45989b77e02aef69754c414b005e9fb0eefa9ab501776e80a6eb28920fd8fdee29d4ca9485fb96c96c624cd6fa44e59d2fa48f17c87e3510f878c05f405e5ec'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/7L1HalIW/versions/596P5Uhe/weakerspiderwebs-26.3.0-4.0.jar'
+
+[update.modrinth]
+mod-id = '7L1HalIW'
+version = '596P5Uhe'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'e0M1UDsY'
+type = 'REQUIRED'
