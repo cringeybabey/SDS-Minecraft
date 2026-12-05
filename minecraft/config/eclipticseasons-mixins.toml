@@ -103,3 +103,17 @@ version = 4
 			MixinClonedChunkSection = true
 			MixinDefaultModelEmitter = true
 			MixinLevelSlice = true
+
+		[mixin.compat.voxy]
+			MixinAccessorModelFactory = true
+			MixinAccessorVoxyRenderSystem = true
+			MixinClientLevel = true
+			MixinGeometryCache = true
+			MixinMapping = true
+			MixinModelBakerySubsystem = true
+			MixinModelFactory = true
+			MixinModelTextureBakery = true
+			MixinWorldUpdater = true
+			ModelFactoryInvoker = true
+			ModelStoreAccessor = true
+			ModelFactoryModelBlockStatePairAccessor = true
