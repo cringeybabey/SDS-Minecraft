@@ -1,6 +1,6 @@
 [Debug]
 	#Show development-related metrics in the on-screen display.
-	DebugInfo = true
+	DebugInfo = false
 	#Renders decorative snow edges on adjacent blocks for seamless terrain transitions.
 	SmoothSnowyEdges = false
 	#Sets the threshold (in ms) for chunk compilation before logging a performance warning.
