@@ -52,6 +52,12 @@
     "speedmultiply": 0.77
   },
   {
+    "mob": "minecraft:zombie_horse",
+    "when": "onjoin",
+    "result": "default",
+    "speedmultiply": 1.02
+  },
+  {
     "mob": "minecraft:skeleton",
     "when": "finalize",
     "result": "default",
