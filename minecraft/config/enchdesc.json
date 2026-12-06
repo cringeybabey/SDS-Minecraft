@@ -52,7 +52,7 @@
       "Text that will be added to the start of each description. This can be used to   ",
       "add indents and other decorators.                                               "
     ],
-    "//default": " ",
+    "//default": "",
     "value": ""
   },
   "suffix": {
