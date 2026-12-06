@@ -1,0 +1,18 @@
+filename = 'naturalsizes-1.2-fabric-26.3.jar'
+name = 'Natural Sizes'
+side = 'server'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-mc-versions = [ '26.3' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.2'
+
+[download]
+hash = '1aa1ab381109fed719ee73da52e933a2048edfac8d729d41f53eac9b15173999f34bfd21390b0b79455dab39c8438dae3d9842cbaddcc45f947f2cc297cd3e5d'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/aGGh86tA/versions/s8mx5uuU/naturalsizes-1.2-fabric-26.3.jar'
+
+[update.modrinth]
+mod-id = 'aGGh86tA'
+version = 's8mx5uuU'
