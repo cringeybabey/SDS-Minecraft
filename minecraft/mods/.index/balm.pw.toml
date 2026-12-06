@@ -1,20 +1,20 @@
-filename = 'balm-fabric-26.3-26.3.0.3.jar'
+filename = 'balm-fabric-26.3-26.3.0.4.jar'
 name = 'Balm'
-side = 'both'
+side = ''
 x-prismlauncher-loaders = [ 'fabric' ]
 x-prismlauncher-mc-versions = [ '26.3' ]
 x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = '26.3.0.3+fabric-26.3'
+x-prismlauncher-version-number = '26.3.0.4+fabric-26.3'
 
 [download]
-hash = 'aaf07f5b94f7015c87df7b242f3f45f0729fb3f72d887745ad5c5ceb31eb071e425254009158774101676d6480f31c832dd60860d79da5b661cc10b84241c319'
+hash = '00fa0120319852015172ca378b6d920bd0d80d7f40863acf468dfa8160ac9f1068cf7f4a8c3f56cfcebd70e83bb3e38110fd0168ae8f75f1f0010e4026686e16'
 hash-format = 'sha512'
 mode = 'url'
-url = 'https://cdn.modrinth.com/data/MBAkmtvl/versions/MYj31XNG/balm-fabric-26.3-26.3.0.3.jar'
+url = 'https://cdn.modrinth.com/data/MBAkmtvl/versions/Y4W5Ikou/balm-fabric-26.3-26.3.0.4.jar'
 
 [update.modrinth]
 mod-id = 'MBAkmtvl'
-version = 'MYj31XNG'
+version = 'Y4W5Ikou'
 
 [[x-prismlauncher-dependencies]]
 addonId = 'P7dR8mSH'
