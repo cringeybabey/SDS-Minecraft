@@ -1,0 +1,21 @@
+filename = 'xcraft-2.2.0-fabric+26.3.jar'
+name = 'xCraft: Drop, XP & Furnace Multiplier'
+side = 'both'
+x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-mc-versions = [ '26.3' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '2.2.0-fabric+26.3'
+
+[download]
+hash = '19b5399a90702e0c6a433df3d44f5f6089df8bae5d5504397e09c875b30b4836a5f54d49e540745cd0ec151fc3bf3e8fd2a2a07f15e546a77f0ae2e62374cdfe'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/v8gHddm5/versions/riPmAM9R/xcraft-2.2.0-fabric%2B26.3.jar'
+
+[update.modrinth]
+mod-id = 'v8gHddm5'
+version = 'riPmAM9R'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'codAaoxh'
+type = 'OPTIONAL'
