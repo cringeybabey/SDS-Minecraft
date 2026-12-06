@@ -8,7 +8,7 @@
 	#Logic: 1 Year = 4 Seasons | 1 Season = 6 Solar Terms.
 	# Default: 7
 	# Range: 1 ~ 5000
-	LastingDaysOfEachTerm = 1
+	LastingDaysOfEachTerm = 7
 	#The index of the Solar Term when the world is first created (1-24).
 	# Default: 4
 	# Range: 1 ~ 24
@@ -150,14 +150,14 @@
 
 [Animal]
 	#Limit animal breeding to their natural, compatible seasons.
-	EnableSeasonalBreed = true
+	EnableSeasonalBreed = false
 	#Restrict breeding to specific hours of the day.
 	EnableTimeBreed = false
 	#Bees become inactive during cold seasons and active during warm ones.
 	EnableSeasonalBee = true
 	#List of seasons where bees are allowed to pollinate plants.
 	#Default: [SPRING]
-	BeePollinateSeasons = ["SPRING", "SUMMER", "AUTUMN"]
+	BeePollinateSeasons = ["SPRING", "SUMMER", "AUTUMN", "WINTER", "NONE"]
 	#List of seasons where bees will leave the hive to fly around.
 	#Default: [SPRING, SUMMER, AUTUMN]
 	BeeActiveSeasons = ["SPRING", "SUMMER", "AUTUMN"]

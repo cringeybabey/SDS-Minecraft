@@ -26,6 +26,12 @@
 
 creaking is faster and hits significantly harder
 
+build (partly) insulated greenhouses with (mostly) glass roofs to allow crops to grow during the winter
+
+skeletons have halved health
+
+zombies move faster
+
 ## TODO
 
 - test and configure droplet sounds
