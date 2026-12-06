@@ -26,8 +26,8 @@
 
 ## TODO
 
-- come back to iris and fab optimized config for it because it's being weird
-
 - test and configure droplet sounds
 
 - craftable saddles, recraftable slabs, faster obsidian mining, faster cobweb mining, craftable cobwebs
+
+- increase mob drops by 1.5

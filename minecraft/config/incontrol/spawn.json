@@ -80,5 +80,12 @@
     "when": "finalize",
     "result": "default",
     "healthmultiply": 0.5
+  },
+  {
+    "mob": "minecraft:creaking",
+    "when": "finalize",
+    "result": "default",
+    "speedmultiply": 2.5,
+    "damagemultiply": 3.0
   }
 ]
