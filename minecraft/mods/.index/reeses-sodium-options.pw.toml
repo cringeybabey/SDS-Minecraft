@@ -1,29 +1,29 @@
-filename = 'reeses-sodium-options-fabric-2.2.6+mc26.3.jar'
+filename = 'reeses-sodium-options-fabric-2.2.5+mc26.3.jar'
 name = "Reese's Sodium Options"
 side = 'client'
 x-prismlauncher-loaders = [ 'fabric' ]
 x-prismlauncher-mc-versions = [ '26.3' ]
 x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = 'mc26.3-2.2.6+fabric'
+x-prismlauncher-version-number = 'mc26.3-2.2.5+fabric'
 
 [download]
-hash = '6ff352edb659d1f000dcff593dc1b7c53753932f7fd69dbcb39e613775a75451810aba09b4df696e3eab8b6380360c88257130ee00bc8671628ec0a73b0b9204'
+hash = '9c6f335618c1ec03cf9030cd88cdc32be5457bf4fbabd49c76ed68df53530730cf4681ec3742f2c6efbd48cb2b784f24c636977a95d78df62af1214ec5488be0'
 hash-format = 'sha512'
 mode = 'url'
-url = 'https://cdn.modrinth.com/data/Bh37bMuy/versions/VqOzCvaS/reeses-sodium-options-fabric-2.2.6%2Bmc26.3.jar'
+url = 'https://cdn.modrinth.com/data/Bh37bMuy/versions/EfchygKx/reeses-sodium-options-fabric-2.2.5%2Bmc26.3.jar'
 
 [update.modrinth]
 mod-id = 'Bh37bMuy'
-version = 'VqOzCvaS'
+version = 'EfchygKx'
 
 [[x-prismlauncher-dependencies]]
 addonId = 'PtjYWJkn'
 type = 'OPTIONAL'
 
 [[x-prismlauncher-dependencies]]
-addonId = 'YL57xq9U'
-type = 'OPTIONAL'
-
-[[x-prismlauncher-dependencies]]
 addonId = 'AANobbMI'
 type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'YL57xq9U'
+type = 'OPTIONAL'

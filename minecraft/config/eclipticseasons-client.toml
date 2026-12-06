@@ -76,6 +76,8 @@
 	SeasonalColorOverrides = ["minecraft:spruce_leaves@#96C24E|0.024,#96C24E|0.096,#96C24E|0.18,#96C24E|0.21600002,#96C24E|0.14400001,#96C24E|0.120000005,#5BAE23|0.120000005,#5BAE23|0.072000004,#000000|0.0,#5BAE23|0.120000005,#5BAE23|0.060000002,#000000|0.0,#BEC936|0.060000002,#BEC936|0.120000005,#BEC936|0.14400001,#BEC936|0.18,#BEC936|0.21600002,#BEC936|0.14400001,#253D24|0.21600002,#253D24|0.24000001,#253D24|0.3,#253D24|0.18,#253D24|0.096,#253D24|0.060000002,#000000|0.0,#619961"]
 	#Visual detail: Occasionally adds small, decorative flowers to grass blocks in Spring.
 	FlowerOnGrass = true
+	#Apply seasonal color shifts to leaf litter. When off, leaf litter keeps its vanilla dry foliage colors.
+	SeasonalDryFoliageColorChange = true
 
 [Sound]
 	#Enable ambient environmental sounds (birds, wind, etc.) based on the season.
