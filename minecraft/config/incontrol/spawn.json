@@ -1,0 +1,78 @@
+[
+  {
+    "mob": "minecraft:zombie",
+    "when": "finalize",
+    "result": "default",
+    "speedmultiply": 1.20
+  },
+  {
+    "mob": "minecraft:husk",
+    "when": "finalize",
+    "result": "default",
+    "speedmultiply": 1.20
+  },
+  {
+    "mob": "minecraft:zombie_villager",
+    "when": "finalize",
+    "result": "default",
+    "speedmultiply": 1.20
+  },
+  {
+    "mob": "minecraft:zombie",
+    "baby": true,
+    "when": "onjoin",
+    "result": "default",
+    "speedmultiply": 0.6
+  },
+  {
+    "mob": "minecraft:husk",
+    "baby": true,
+    "when": "onjoin",
+    "result": "default",
+    "speedmultiply": 0.6
+  },
+  {
+    "mob": "minecraft:zombie_villager",
+    "baby": true,
+    "when": "onjoin",
+    "result": "default",
+    "speedmultiply": 0.6
+  },
+  {
+    "mob": "minecraft:zombified_piglin",
+    "when": "finalize",
+    "result": "default",
+    "speedmultiply": 1.14
+  },
+  {
+    "mob": "minecraft:zombified_piglin",
+    "baby": true,
+    "when": "onjoin",
+    "result": "default",
+    "speedmultiply": 0.77
+  },
+  {
+    "mob": "minecraft:skeleton",
+    "when": "finalize",
+    "result": "default",
+    "healthmultiply": 0.5
+  },
+  {
+    "mob": "minecraft:stray",
+    "when": "finalize",
+    "result": "default",
+    "healthmultiply": 0.5
+  },
+  {
+    "mob": "minecraft:parched",
+    "when": "finalize",
+    "result": "default",
+    "healthmultiply": 0.5
+  },
+  {
+    "mob": "minecraft:bogged",
+    "when": "finalize",
+    "result": "default",
+    "healthmultiply": 0.5
+  }
+]
