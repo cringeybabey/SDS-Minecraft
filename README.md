@@ -38,6 +38,8 @@ sealed spaces trap heat
 
 - get rid of experimental settings and custom screen warning
 
+- datapacks and store advancement edits to datapack for server
+
 ## enchantments to keep
 
 ## enchantments to remove
