@@ -24,6 +24,8 @@ minecarts and ladders are faster
 
 sealed spaces trap heat
 
+you can reroll enchantments by clicking the book icon in the enchanting table interface
+
 ## TODO
 
 - come back to iris and fab optimized config for it because it's being weird
@@ -39,6 +41,8 @@ sealed spaces trap heat
 - get rid of experimental settings and custom screen warning
 
 - datapacks and store advancement edits to datapack for server
+
+- easy enchantments reroll button visibility bug report
 
 ## enchantments to keep
 
