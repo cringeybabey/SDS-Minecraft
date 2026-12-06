@@ -1,7 +1,7 @@
 [Core]
 	#Controls the intensity of seasonal simulation
 	#Allowed Values: ENVIRONMENT, ECOLOGY, AGRICULTURE, SURVIVAL, CUSTOM
-	SeasonalSimulationLevel = "AGRICULTURE"
+	SeasonalSimulationLevel = "SURVIVAL"
 
 [Season]
 	#The duration of a single Solar Term in Minecraft days.
@@ -76,16 +76,16 @@
 	#Adjusts the recession speed of atmospheric snow overlays during warmer periods.
 	# Default: 1.0
 	# Range: 0.0 ~ 20.0
-	SnowMeltSpeedMultiplier = 1.5
+	SnowMeltSpeedMultiplier = 1.4
 	#Automatically reset weather to clear after the player wakes up from a bed.
 	ClearAfterSleep = true
 
 #This module governs how seasonal temperature shifts affect the physical world and the player.
 [Temperature]
 	#Allow accumulated snow layers and ice to melt as the temperature rises.
-	IceAndSnowMelt = false
+	IceAndSnowMelt = true
 	#Allow natural snowfall and snow accumulation during cold periods.
-	IceAndSnow = false
+	IceAndSnow = true
 	#If enabled, water in frozen biomes follows vanilla behavior and turns into ice.
 	WaterFreezesInFrozenBiomes = true
 	#Prevents physical snow from melting in naturally snowy biomes, even during hot seasons.
@@ -97,11 +97,11 @@
 	#Restrict plant growth based on their compatible seasons.
 	EnableSeasonalCrop = true
 	#Restrict plant growth based on local environmental humidity.
-	EnableCropHumidityControl = false
+	EnableCropHumidityControl = true
 	#Smooths out humidity changes between different areas or time periods.
 	CropHumidityTransition = true
 	#Bone meal may fail under unsuitable growing conditions.
-	RestrictBoneMeal = true
+	RestrictBoneMeal = false
 	#Show a message if bone meal fails to work due to incorrect season or humidity.
 	BoneMealFailureMessage = true
 	#Consume the bone meal item even if the growth attempt fails.
@@ -150,19 +150,19 @@
 
 [Animal]
 	#Limit animal breeding to their natural, compatible seasons.
-	EnableSeasonalBreed = false
+	EnableSeasonalBreed = true
 	#Restrict breeding to specific hours of the day.
 	EnableTimeBreed = false
 	#Bees become inactive during cold seasons and active during warm ones.
-	EnableSeasonalBee = false
+	EnableSeasonalBee = true
 	#List of seasons where bees are allowed to pollinate plants.
 	#Default: [SPRING]
-	BeePollinateSeasons = ["SPRING"]
+	BeePollinateSeasons = ["SPRING", "SUMMER", "AUTUMN"]
 	#List of seasons where bees will leave the hive to fly around.
 	#Default: [SPRING, SUMMER, AUTUMN]
 	BeeActiveSeasons = ["SPRING", "SUMMER", "AUTUMN"]
 	#Modify fishing mechanics based on the current season (e.g., Summer bonuses).
-	EnableSeasonalFishing = false
+	EnableSeasonalFishing = true
 	#List of seasons where fishing is most effective.
 	#Default: [SUMMER]
 	FishingSeasons = ["SUMMER"]

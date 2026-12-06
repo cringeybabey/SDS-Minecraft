@@ -24,10 +24,17 @@
 
 - Sealed spaces trap heat. This can be used with a glass roof to make a greenhouse with which you can grow crops in winter.
 
+creaking is faster and hits significantly harder
+
 ## TODO
 
 - test and configure droplet sounds
 
 - craftable saddles, recraftable slabs, faster obsidian mining, faster cobweb mining, craftable cobwebs
 
+<<<<<<< HEAD
+=======
+- stone recipes
+
+>>>>>>> c289e2a (seasons tweaks)
 - increase mob drops by 1.5
