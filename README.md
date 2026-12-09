@@ -45,3 +45,5 @@ zombies move faster
 - add snuffles and add to terralith biomes
 
 - joy of painting, biomes o plenty for nethern, banner capes, stalker creepers, astrocraft, farmer's delight, capes
+
+- farmer's delight compat with seasons
