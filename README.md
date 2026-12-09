@@ -1,28 +1,28 @@
 # SDS-Minecraft
 
-you can sort your inventory with the sort button (looks like a z), or by pressing "R"
+- You can sort your inventory with the sort button (looks like a z), or by pressing "R".
 
-you can dump your inventory into a chest with the move all button (up arrow), or by pressing "Shift+R"
+- You can dump your inventory into a chest with the move all button (up arrow), or by pressing "Shift+R".
 
-sneaking to hide from mobs is significantly more effective than in vanilla
+- Bows, crossbows, and shields can be plated with netherrite. This doesn't affect their stats other than their durability.
 
-bows, crossbows, and shields can be plated with netherrite. this doesn't affect their stats other than their durability
+- Bows have a "perfect shot" window, which will deal a critical hit if you time it right (notice the experience bar while firing).
 
-bows have a "perfect shot" window, which will deal a critical hit if you time it right (notice the experience bar while firing)
+- Sneaking to hide from mobs is significantly more effective than in vanilla.
 
-you don't need an arrow in your inventory for infinity
+- You don't need an arrow in your inventory for infinity.
 
-press y to open the female gender mod if you want to give your character boobs
+- Press "Y" to open the female gender menu if you want to give your character boobs.
 
-craft copper horns to call your horse
+- Craft copper horns to call your horse to wherever you are.
 
-look at a horse with a carrot out to see its stats
+- Look at a horse with a carrot out to see its stats.
 
-horses will not wander too far from the position you got off them, even if you don't tie them to a fence
+- Horses will not wander too far from the position you got off them, even if you don't tie them to a fence.
 
-minecarts and ladders are faster
+- Minecarts and ladders climbing are faster, use them!
 
-sealed spaces trap heat
+- Sealed spaces trap heat. This can be used with a glass roof to make a greenhouse with which you can grow crops in winter.
 
 ## TODO
 
@@ -31,5 +31,3 @@ sealed spaces trap heat
 - test and configure droplet sounds
 
 - craftable saddles, recraftable slabs, faster obsidian mining, faster cobweb mining, craftable cobwebs
-
-- rebalance creaking, skeleton, zombie
