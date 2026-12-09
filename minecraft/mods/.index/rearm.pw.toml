@@ -1,29 +1,29 @@
-filename = 'rearm-fabric-2.5.10+26.3.jar'
-name = 'ReArm: Combat Overhaul'
-side = 'both'
+filename = 'rearm-fabric-2.5.11+26.3.jar'
+name = 'ReArm'
+side = ''
 x-prismlauncher-loaders = [ 'fabric' ]
 x-prismlauncher-mc-versions = [ '26.3' ]
 x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = '2.5.10+26.3'
+x-prismlauncher-version-number = '2.5.11+26.3'
 
 [download]
-hash = '74bb18e95ae4ec0c6b4c365cee2d0ef734df48c1f9a244bba19187478a56b09848064f4f7ec1cff7c06569d95f9d430563b1a6c708aaa307ec56df3f6377f637'
+hash = 'd490af42551c86ec5a36edb1ef2968d9f398e4de8392aa8009d94a24841a893291248166c1cd6a906c28562198a25743bdb8dd91ce177b10c0e9667785f01fe0'
 hash-format = 'sha512'
 mode = 'url'
-url = 'https://cdn.modrinth.com/data/NHzN2FGz/versions/ccBwP9oa/rearm-fabric-2.5.10%2B26.3.jar'
+url = 'https://cdn.modrinth.com/data/NHzN2FGz/versions/xJUsGkfe/rearm-fabric-2.5.11%2B26.3.jar'
 
 [update.modrinth]
 mod-id = 'NHzN2FGz'
-version = 'ccBwP9oa'
+version = 'xJUsGkfe'
 
 [[x-prismlauncher-dependencies]]
 addonId = 'EgugIDm8'
 type = 'REQUIRED'
 
 [[x-prismlauncher-dependencies]]
-addonId = 'hYykXjDp'
+addonId = 'P7dR8mSH'
 type = 'REQUIRED'
 
 [[x-prismlauncher-dependencies]]
-addonId = 'P7dR8mSH'
+addonId = 'hYykXjDp'
 type = 'REQUIRED'

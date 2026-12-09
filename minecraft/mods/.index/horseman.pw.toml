@@ -1,20 +1,20 @@
-filename = 'horseman-fabric-26.3-1.7.8.jar'
+filename = 'horseman-fabric-26.3-1.7.9.jar'
 name = 'Horseman'
-side = 'both'
+side = ''
 x-prismlauncher-loaders = [ 'fabric' ]
 x-prismlauncher-mc-versions = [ '26.3' ]
 x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = '1.7.8'
+x-prismlauncher-version-number = '1.7.9'
 
 [download]
-hash = '8b3f95902b341ef0e83d1f22da219bdcbc2d1c4c7714b07d7540afa40c0722421dd76048f4837ed7f98a14bc0e11e9ab9ce124c72c0000753ebf7ed7efd8a646'
+hash = '69d571ff1b6326db6387fa8e1bb055cca011df8fc60f4380f0985452cbaa392bc40cdac3b0bd8b6c425765add4e4e6691628b971a064d77bda2d2b32bf945dfd'
 hash-format = 'sha512'
 mode = 'url'
-url = 'https://cdn.modrinth.com/data/qIv5FhAA/versions/BF7JN61u/horseman-fabric-26.3-1.7.8.jar'
+url = 'https://cdn.modrinth.com/data/qIv5FhAA/versions/myS2jNCv/horseman-fabric-26.3-1.7.9.jar'
 
 [update.modrinth]
 mod-id = 'qIv5FhAA'
-version = 'BF7JN61u'
+version = 'myS2jNCv'
 
 [[x-prismlauncher-dependencies]]
 addonId = 'ohNO6lps'

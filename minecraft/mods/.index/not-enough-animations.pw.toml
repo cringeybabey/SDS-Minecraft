@@ -1,20 +1,20 @@
-filename = 'notenoughanimations-fabric-1.12.7-mc26.3.jar'
-name = 'Not Enough Animations'
-side = 'client'
+filename = 'notenoughanimations-fabric-1.12.8-mc26.3.jar'
+name = 'NotEnoughAnimations'
+side = ''
 x-prismlauncher-loaders = [ 'fabric' ]
 x-prismlauncher-mc-versions = [ '26.3' ]
 x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = '1.12.7'
+x-prismlauncher-version-number = '1.12.8'
 
 [download]
-hash = '56983d1591b382e0fc2689f639eab9b92a9c3c27cf5269cdcf0363f43c603698c7efa1f4bd287ec939232c179e44297d8130267500df3099d13e853a5c4bb63d'
+hash = 'e7d0e9b2b62ea14cdfe7e47918d3497000d98f0456b362d64cea2c1806c041c67d42162a7f7b2915a2c5daf7d227106d209baac5f0d68c72ed787f39008ba118'
 hash-format = 'sha512'
 mode = 'url'
-url = 'https://cdn.modrinth.com/data/MPCX6s5C/versions/bznXVEiI/notenoughanimations-fabric-1.12.7-mc26.3.jar'
+url = 'https://cdn.modrinth.com/data/MPCX6s5C/versions/U91Zwupb/notenoughanimations-fabric-1.12.8-mc26.3.jar'
 
 [update.modrinth]
 mod-id = 'MPCX6s5C'
-version = 'bznXVEiI'
+version = 'U91Zwupb'
 
 [[x-prismlauncher-dependencies]]
 addonId = 'P7dR8mSH'
