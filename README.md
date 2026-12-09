@@ -41,3 +41,5 @@ zombies move faster
 - stone recipes
 
 - increase mob drops by 1.5
+
+- add snuffles and add to terralith biomes
