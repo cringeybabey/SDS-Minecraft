@@ -41,7 +41,7 @@
 	"typingSoundEffect": {
 		"id": "typing",
 		"soundEvent": "sounds:ui.inventory.scroll",
-		"shouldPlay": true,
+		"shouldPlay": false,
 		"pitch": 1.6,
 		"volume": 0.4
 	},
