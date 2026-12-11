@@ -1,5 +1,8 @@
 {
     "Features": {
+        "enable_lock_slots": {
+            "value": false
+        },
         "highlight_foused_items": {
             "value": false
         },
@@ -11,6 +14,9 @@
         "enable_updates_check": false,
         "for_modpack_devs": true,
         "first_run": false,
+        "enable_lock_slots": {
+            "value": false
+        },
         "villager_trading_enable": {
             "value": false
         },
@@ -34,6 +40,11 @@
             "value": false
         },
         "show_button_tooltips": false
+    },
+    "LockedSlotsSettings": {
+        "enable_lock_slots": {
+            "value": false
+        }
     },
     "AutoRefillSettings": {
         "disable_for_drop_item": {
