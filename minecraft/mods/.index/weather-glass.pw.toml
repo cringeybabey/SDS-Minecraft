@@ -1,0 +1,25 @@
+filename = 'weatherglass-0.6.2-26.3-fabric.jar'
+name = 'Weather Glass'
+side = ''
+x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-mc-versions = [ '26.3' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'Weather Glass 0.6.2'
+
+[download]
+hash = 'ca93191d21ea50ab921bfbe79f748f94eba3ada1'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9613436
+project-id = 1757481
+
+[[x-prismlauncher-dependencies]]
+addonId = '306612'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '421897'
+type = 'OPTIONAL'

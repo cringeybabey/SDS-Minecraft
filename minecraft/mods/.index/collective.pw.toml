@@ -1,18 +1,18 @@
-filename = 'collective-26.3.0-8.90.jar'
+filename = 'collective-26.3.0-8.92.jar'
 name = 'Collective'
 side = ''
 x-prismlauncher-dependencies = []
 x-prismlauncher-loaders = [ 'neoforge', 'forge', 'quilt', 'fabric' ]
 x-prismlauncher-mc-versions = [ '26.3' ]
 x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = '26.3.0-8.90-fabric+forge+neo'
+x-prismlauncher-version-number = '26.3.0-8.92-fabric+forge+neo'
 
 [download]
-hash = '51bb4c48749f3db1d1f8ffd722c2534915da0b0906bd520f8037d328cb46a31c14f2b6736b01c9d7a51dc173a517a8f8541a3ea141ddf2441b01d4a67d7023d4'
+hash = '918080868bbfcd1792b759c02b1f97daa0d428de9d12eda46af5f7843b5acb204854889a7c56507af497d79caec1efa9db197e78b082c85db3cfdaaf482ccca3'
 hash-format = 'sha512'
 mode = 'url'
-url = 'https://cdn.modrinth.com/data/e0M1UDsY/versions/mef3AzjQ/collective-26.3.0-8.90.jar'
+url = 'https://cdn.modrinth.com/data/e0M1UDsY/versions/Cotdrdd2/collective-26.3.0-8.92.jar'
 
 [update.modrinth]
 mod-id = 'e0M1UDsY'
-version = 'mef3AzjQ'
+version = 'Cotdrdd2'
