@@ -46,4 +46,4 @@ zombies move faster
 
 - joy of painting, biomes o plenty for nethern, banner capes, stalker creepers, astrocraft, farmer's delight, capes
 
-- farmer's delight compat with seasons
+- snow real magic and compat?
