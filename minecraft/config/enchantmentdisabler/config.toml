@@ -36,7 +36,6 @@ disabledEnchantmentsV2 = [
     [ "enchantencore:nether_protection", { table = false, loot = false, trade = false } ],
     [ "enchantencore:night_protection", { table = false, loot = false, trade = false } ],
     [ "enchantencore:wither_protection", { table = false, loot = false, trade = false } ],
-    [ "enchantencore:day_protection", { table = false, loot = false, trade = false } ],
     [ "enchantencore:bane_of_bosses", { table = false, loot = false, trade = false } ],
     [ "enchantencore:bane_of_endborn", { table = false, loot = false, trade = false } ],
     [ "enchantencore:bane_of_netherborn", { table = false, loot = false, trade = false } ],
@@ -85,11 +84,9 @@ disabledEnchantmentsV2 = [
     [ "enchantencore:crank_curse", { table = false, loot = false, trade = false } ],
     [ "enchantencore:color_blindness_curse", { table = false, loot = false, trade = false } ],
     [ "enchantencore:randomness_curse", { table = false, loot = false, trade = false } ],
-    [ "enchantencore:shortsight_curse", { table = false, loot = false, trade = false } ],
     [ "enchantmentsplus:payback", { table = false, loot = false, trade = false } ],
     [ "enchantmentsplus:endslayer", { table = false, loot = false, trade = false } ],
     [ "enchantmentsplus:cubical", { table = false, loot = false, trade = false } ],
-    [ "enchantmentsplus:blazewalker", { table = false, loot = false, trade = false } ],
     [ "enchantmentsplus:moonwalker", { table = false, loot = false, trade = false } ],
     [ "enchantmentsplus:raider", { table = false, loot = false, trade = false } ],
     [ "enchantments:glow", { table = false, loot = false, trade = false } ],
@@ -97,7 +94,6 @@ disabledEnchantmentsV2 = [
     [ "enchantments:healthy", { table = false, loot = false, trade = false } ],
     [ "enchantments:jump", { table = false, loot = false, trade = false } ],
     [ "enchantments:speed", { table = false, loot = false, trade = false } ],
-    [ "enchantments:strength", { table = false, loot = false, trade = false } ],
     [ "enchantments:strength", { table = false, loot = false, trade = false } ],
     [ "enchantments:shulker", { table = false, loot = false, trade = false } ],
     [ "enchantments:villager_healer", { table = false, loot = false, trade = false } ],
@@ -114,7 +110,7 @@ disabledEnchantmentsV2 = [
     [ "enchantments:snowman", { table = false, loot = false, trade = false } ],
     [ "enchantments:santaslauncher", { table = false, loot = false, trade = false } ],
     [ "enchantments:grinchspresent", { table = false, loot = false, trade = false } ],
-    [ "enchantments:rudolphswrath", { table = false, loot = false, trade = false } ],
+    [ "enchantments:rudolphswrath", { table = false, loot = false, trade = false } ]
 ]
 disabledEnchantments = [  ]
 
