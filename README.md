@@ -44,34 +44,33 @@
 
 ## TODO
 
-- craftable saddles, faster obsidian mining, faster cobweb mining, craftable cobwebs
+- add title screen thing so people know it's working
+
+- datapacks and store advancement edits to datapack for server
 
 - add snuffles and add to terralith biomes
+
+- craftable saddles, faster obsidian mining, faster cobweb mining, craftable cobwebs
 
 - joy of painting, biomes o plenty for nethern, banner capes, stalker creepers, astrocraft, farmer's delight, capes
 
 - snow real magic and compat?
 
-- datapacks and store advancement edits to datapack for server
-
 - hoe enchants
 
 - rebalance trident
 
+- re-check out kinetic protection, lunar sight
 
-kinetic protection, lunar sight
+- find knockback protection with the best name
 
-find knockback protection with the best name
+- find other frost aspect thing
 
-find other frost aspect thing
+- void step is pretty cool https://modrinth.com/datapack/moreenchantments
 
-add title screen thing so people know it's working
+- better fog
 
-void step is pretty cool https://modrinth.com/datapack/moreenchantments
-
-better fog
-
-check out other enchant mods
+- check out other enchant mods
 
 ## VanillaTweaks reference:
 
