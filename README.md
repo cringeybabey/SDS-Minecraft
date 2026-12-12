@@ -24,21 +24,15 @@
 
 - Sealed spaces trap heat. This can be used with a glass roof to make a greenhouse with which you can grow crops in winter.
 
-creaking is faster and hits significantly harder
+- Mobs have been rebalanced: Zombies move faster, skeletons have less health, and the creaking is significantly more dangerous.
 
-build (partly) insulated greenhouses with (mostly) glass roofs to allow crops to grow during the winter
+- You can reroll enchantments by clicking the icon in the enchanting table interface where the book normally is.
 
-skeletons have halved health
-
-zombies move faster
-
-you can reroll enchantments by clicking the book icon in the enchanting table interface
-
-parry a projectile by blocking at the right time
+- You can parry a projectile and with a shield and send it flying back to its target by blocking at the right time.
 
 ## TODO
 
-- craftable saddles, recraftable slabs, faster obsidian mining, faster cobweb mining, craftable cobwebs
+- craftable saddles, faster obsidian mining, faster cobweb mining, craftable cobwebs
 
 - add snuffles and add to terralith biomes
 
