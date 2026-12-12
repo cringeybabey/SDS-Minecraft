@@ -5,7 +5,9 @@
     "opacity": 0.5,
     "distanceScaling": 0.0
   },
-  "splatter": {},
+  "splatter": {
+    "density": 0.49300003
+  },
   "skittering_dust": {},
   "smoke": {},
   "heavy_snow": {},
@@ -22,7 +24,7 @@
   },
   "shrub": {},
   "ripple": {
-    "density": 0.597,
+    "density": 0.652,
     "opacity": 0.5,
     "size": 0.5
   },
