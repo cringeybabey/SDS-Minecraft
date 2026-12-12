@@ -36,13 +36,7 @@ you can reroll enchantments by clicking the book icon in the enchanting table in
 
 ## TODO
 
-- test and configure droplet sounds
-
 - craftable saddles, recraftable slabs, faster obsidian mining, faster cobweb mining, craftable cobwebs
-
-- stone recipes
-
-- increase mob drops by 1.5
 
 - add snuffles and add to terralith biomes
 
@@ -50,8 +44,8 @@ you can reroll enchantments by clicking the book icon in the enchanting table in
 
 - snow real magic and compat?
 
-- get rid of experimental settings and custom screen warning
-
 - datapacks and store advancement edits to datapack for server
 
 - easy enchantments reroll button visibility bug report
+
+- hoe enchants
