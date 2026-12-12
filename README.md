@@ -48,6 +48,19 @@ parry a projectile by blocking at the right time
 
 - datapacks and store advancement edits to datapack for server
 
-- easy enchantments reroll button visibility bug report
-
 - hoe enchants
+
+
+kinetic protection, lunar sight
+
+find knockback protection with the best name
+
+find other frost aspect thing
+
+add title screen thing so people know it's working
+
+void step is pretty cool https://modrinth.com/datapack/moreenchantments
+
+better fog
+
+remove unused enchant mods
