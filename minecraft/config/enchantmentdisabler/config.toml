@@ -110,7 +110,8 @@ disabledEnchantmentsV2 = [
     [ "enchantments:snowman", { table = false, loot = false, trade = false } ],
     [ "enchantments:santaslauncher", { table = false, loot = false, trade = false } ],
     [ "enchantments:grinchspresent", { table = false, loot = false, trade = false } ],
-    [ "enchantments:rudolphswrath", { table = false, loot = false, trade = false } ]
+    [ "enchantments:rudolphswrath", { table = false, loot = false, trade = false } ],
+    [ "enchantmentsplus:blazewalker", { table = false, loot = false, trade = false } ]
 ]
 disabledEnchantments = [  ]
 
