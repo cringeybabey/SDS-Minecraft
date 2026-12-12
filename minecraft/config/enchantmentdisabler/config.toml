@@ -139,7 +139,8 @@ disabledEnchantmentsV2 = [
     [ "enchantments:big_foot", { table = false, loot = false, trade = false } ],
     [ "agility_enchantment:agility", { table = false, loot = true, trade = true } ],
     [ "rpg_enchantments:lightweight", { table = false, loot = false, trade = false } ],
-    [ "rpg_enchantments:cleave", { table = false, loot = false, trade = false } ]
+    [ "rpg_enchantments:cleave", { table = false, loot = false, trade = false } ],
+    [ "rpg_enchantments:impact", { table = false, loot = false, trade = false } ]
 ]
 disabledEnchantments = [  ]
 
