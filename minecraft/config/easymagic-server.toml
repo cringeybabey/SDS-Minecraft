@@ -4,7 +4,7 @@ convert_vanilla_enchanting_table_when_interacting = true
 #Choose how many enchantments are shown on the enchanting tooltip, if any at all.
 #Default Value: SINGLE
 #Allowed Values: NONE, SINGLE, ALL
-enchantment_hint = "NONE"
+enchantment_hint = "ALL"
 
 [enchanting_power]
 	#Amount of bookshelves required to perform enchantments at the highest level.
