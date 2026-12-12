@@ -123,7 +123,9 @@ disabledEnchantmentsV2 = [
     [ "rpg_enchantments:bulwark", { table = false, loot = false, trade = false } ],
     [ "enchantsplus:kinetic_protection", { table = false, loot = false, trade = false } ],
     [ "rpg_enchantments:lightweight", { table = false, loot = false, trade = false } ],
-    [ "enchantsplus:vitality", { table = false, loot = false, trade = false } ]
+    [ "enchantsplus:vitality", { table = false, loot = false, trade = false } ],
+    [ "enchantsplus:swift_strike", { table = false, loot = false, trade = false } ],
+    [ "rpg_enchantments:lifebound", { table = false, loot = false, trade = false } ]
 ]
 disabledEnchantments = [  ]
 
