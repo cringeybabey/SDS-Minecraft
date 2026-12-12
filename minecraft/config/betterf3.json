@@ -7,7 +7,7 @@
 		"auto_start": false,
 		"animationSpeed": 2.0,
 		"always_show_ping": false,
-		"hide_debug_crosshair": true,
+		"hide_debug_crosshair": false,
 		"background_color": 1867534416,
 		"space_modules": false,
 		"always_show_profiler": false,
