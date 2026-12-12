@@ -132,7 +132,8 @@ disabledEnchantmentsV2 = [
     [ "enchantsplus:pyrolysis", { table = false, loot = false, trade = false } ],
     [ "enchantsplus:gluttony", { table = false, loot = false, trade = false } ],
     [ "enchantments:telekinesis", { table = false, loot = false, trade = false } ],
-    [ "enchantments:wither", { table = false, loot = false, trade = false } ]
+    [ "enchantments:wither", { table = false, loot = false, trade = false } ],
+    [ "enchantments:smelting_touch", { table = false, loot = false, trade = false } ]
 ]
 disabledEnchantments = [  ]
 

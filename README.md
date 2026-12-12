@@ -34,6 +34,8 @@ zombies move faster
 
 you can reroll enchantments by clicking the book icon in the enchanting table interface
 
+parry a projectile by blocking at the right time
+
 ## TODO
 
 - craftable saddles, recraftable slabs, faster obsidian mining, faster cobweb mining, craftable cobwebs
