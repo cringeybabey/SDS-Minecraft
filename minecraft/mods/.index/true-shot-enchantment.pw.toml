@@ -1,0 +1,18 @@
+filename = 'true-shot-enchantment-1.0.3.jar'
+name = 'True Shot Enchantment'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge', 'forge', 'quilt', 'fabric' ]
+x-prismlauncher-mc-versions = [ '26.3' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.0.3+mod'
+
+[download]
+hash = '070d6d4162e38c8c80e9fd42d05feb434f2b7718a2eba1b2455b47dfa79b556dc4b3c8170fb694c86589746c9e3efa099a3779fbae21eb60508e0fc2c7557e93'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/6WlIIH7l/versions/co62Zb6y/true-shot-enchantment-1.0.3.jar'
+
+[update.modrinth]
+mod-id = '6WlIIH7l'
+version = 'co62Zb6y'

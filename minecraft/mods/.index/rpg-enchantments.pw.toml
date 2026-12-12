@@ -1,0 +1,18 @@
+filename = 'rpg-enchantments-1.1.2.jar'
+name = 'RPG Enchantments'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge', 'forge', 'quilt', 'fabric' ]
+x-prismlauncher-mc-versions = [ '26.3' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.1.2+mod'
+
+[download]
+hash = '39cf8fc07066441b695e5d58c99f5da3d32c6b23cef156642eca09f16abf8c8e783609957088ff67f403a8bdf68c87abff0dc8a9689a9c5263b57e2a4f645130'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/rAL0zAZC/versions/HlYWudoo/rpg-enchantments-1.1.2.jar'
+
+[update.modrinth]
+mod-id = 'rAL0zAZC'
+version = 'HlYWudoo'

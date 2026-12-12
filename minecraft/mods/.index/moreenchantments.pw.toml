@@ -1,0 +1,18 @@
+filename = 'moreenchantments-1.7.jar'
+name = 'More Enchants'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-mc-versions = [ '26.3' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.7+mod'
+
+[download]
+hash = 'bfd7166b58d8d2862f9383d7af076796b906a5662f8c6c8beb4d0eda71db76c695d0f8fe8bc110e664c650014edc885282ba345074d87492808c3bc378bb5759'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/LbDPuvYD/versions/kaW3vNPI/moreenchantments-1.7.jar'
+
+[update.modrinth]
+mod-id = 'LbDPuvYD'
+version = 'kaW3vNPI'
