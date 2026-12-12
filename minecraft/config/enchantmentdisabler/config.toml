@@ -138,7 +138,8 @@ disabledEnchantmentsV2 = [
     [ "true_shot_enchantment:true_shot", { table = false, loot = true, trade = false } ],
     [ "enchantments:big_foot", { table = false, loot = false, trade = false } ],
     [ "agility_enchantment:agility", { table = false, loot = true, trade = true } ],
-    [ "rpg_enchantments:lightweight", { table = false, loot = false, trade = false } ]
+    [ "rpg_enchantments:lightweight", { table = false, loot = false, trade = false } ],
+    [ "rpg_enchantments:cleave", { table = false, loot = false, trade = false } ]
 ]
 disabledEnchantments = [  ]
 
