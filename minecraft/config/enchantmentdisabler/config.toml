@@ -117,12 +117,9 @@ disabledEnchantmentsV2 = [
     [ "enchantmentsplus:toxicstrike", { table = false, loot = false, trade = false } ],
     [ "enchantmentsplus:levitation", { table = false, loot = false, trade = false } ],
     [ "enchantmentsplus:mysticmind", { table = false, loot = false, trade = false } ],
-    [ "enchantmentsplus:lunarsight", { table = false, loot = false, trade = false } ],
     [ "enchantsplus:outreach", { table = false, loot = false, trade = false } ],
     [ "enchantments:witchs_brew", { table = false, loot = false, trade = false } ],
     [ "rpg_enchantments:bulwark", { table = false, loot = false, trade = false } ],
-    [ "enchantsplus:kinetic_protection", { table = false, loot = false, trade = false } ],
-    [ "rpg_enchantments:lightweight", { table = false, loot = false, trade = false } ],
     [ "enchantsplus:vitality", { table = false, loot = false, trade = false } ],
     [ "enchantsplus:swift_strike", { table = false, loot = false, trade = false } ],
     [ "rpg_enchantments:lifebound", { table = false, loot = false, trade = false } ],
@@ -133,7 +130,15 @@ disabledEnchantmentsV2 = [
     [ "enchantsplus:gluttony", { table = false, loot = false, trade = false } ],
     [ "enchantments:telekinesis", { table = false, loot = false, trade = false } ],
     [ "enchantments:wither", { table = false, loot = false, trade = false } ],
-    [ "enchantments:smelting_touch", { table = false, loot = false, trade = false } ]
+    [ "enchantments:smelting_touch", { table = false, loot = false, trade = false } ],
+    [ "enchantments:harvesting_touch", { table = false, loot = false, trade = false } ],
+    [ "enchantments:burning_protection", { table = false, loot = false, trade = false } ],
+    [ "enchantments:gravity", { table = false, loot = false, trade = false } ],
+    [ "soulbound_enchantment:soulbound", { table = false, loot = true, trade = true } ],
+    [ "true_shot_enchantment:true_shot", { table = false, loot = true, trade = false } ],
+    [ "enchantments:big_foot", { table = false, loot = false, trade = false } ],
+    [ "agility_enchantment:agility", { table = false, loot = true, trade = true } ],
+    [ "rpg_enchantments:lightweight", { table = false, loot = false, trade = false } ]
 ]
 disabledEnchantments = [  ]
 
