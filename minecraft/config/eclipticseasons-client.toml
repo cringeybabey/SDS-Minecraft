@@ -77,7 +77,7 @@
 	#Visual detail: Occasionally adds small, decorative flowers to grass blocks in Spring.
 	FlowerOnGrass = true
 	#Apply seasonal color shifts to leaf litter. When off, leaf litter keeps its vanilla dry foliage colors.
-	SeasonalDryFoliageColorChange = true
+	SeasonalDryFoliageColorChange = false
 
 [Sound]
 	#Enable ambient environmental sounds (birds, wind, etc.) based on the season.
