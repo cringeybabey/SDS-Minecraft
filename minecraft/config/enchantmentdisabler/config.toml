@@ -125,7 +125,14 @@ disabledEnchantmentsV2 = [
     [ "rpg_enchantments:lightweight", { table = false, loot = false, trade = false } ],
     [ "enchantsplus:vitality", { table = false, loot = false, trade = false } ],
     [ "enchantsplus:swift_strike", { table = false, loot = false, trade = false } ],
-    [ "rpg_enchantments:lifebound", { table = false, loot = false, trade = false } ]
+    [ "rpg_enchantments:lifebound", { table = false, loot = false, trade = false } ],
+    [ "enchantments:attack_speed", { table = false, loot = false, trade = false } ],
+    [ "enchantments:evoking", { table = false, loot = false, trade = false } ],
+    [ "enchantments:lifesteal", { table = false, loot = false, trade = false } ],
+    [ "enchantsplus:pyrolysis", { table = false, loot = false, trade = false } ],
+    [ "enchantsplus:gluttony", { table = false, loot = false, trade = false } ],
+    [ "enchantments:telekinesis", { table = false, loot = false, trade = false } ],
+    [ "enchantments:wither", { table = false, loot = false, trade = false } ]
 ]
 disabledEnchantments = [  ]
 
