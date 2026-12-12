@@ -1,6 +1,6 @@
 filename = 'leavesbegone-v26.3.0-mc26.3.x+fabric.jar'
 name = 'Leaves Be Gone'
-side = 'server'
+side = 'both'
 x-prismlauncher-loaders = [ 'fabric' ]
 x-prismlauncher-mc-versions = [ '26.3' ]
 x-prismlauncher-release-type = 'release'
@@ -17,13 +17,13 @@ mod-id = 'AVq17PqV'
 version = 'Ttuy044k'
 
 [[x-prismlauncher-dependencies]]
+addonId = 'QAGBst4M'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
 addonId = 'P7dR8mSH'
 type = 'REQUIRED'
 
 [[x-prismlauncher-dependencies]]
 addonId = 'ohNO6lps'
-type = 'REQUIRED'
-
-[[x-prismlauncher-dependencies]]
-addonId = 'QAGBst4M'
 type = 'REQUIRED'

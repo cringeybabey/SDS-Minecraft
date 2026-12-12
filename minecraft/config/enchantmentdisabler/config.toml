@@ -111,7 +111,13 @@ disabledEnchantmentsV2 = [
     [ "enchantments:santaslauncher", { table = false, loot = false, trade = false } ],
     [ "enchantments:grinchspresent", { table = false, loot = false, trade = false } ],
     [ "enchantments:rudolphswrath", { table = false, loot = false, trade = false } ],
-    [ "enchantmentsplus:blazewalker", { table = false, loot = false, trade = false } ]
+    [ "enchantmentsplus:blazewalker", { table = false, loot = false, trade = false } ],
+    [ "enchantmentsplus:lifesteal", { table = false, loot = false, trade = false } ],
+    [ "enchantmentsplus:thunderlord", { table = false, loot = false, trade = false } ],
+    [ "enchantmentsplus:toxicstrike", { table = false, loot = false, trade = false } ],
+    [ "enchantmentsplus:levitation", { table = false, loot = false, trade = false } ],
+    [ "enchantmentsplus:mysticmind", { table = false, loot = false, trade = false } ],
+    [ "enchantmentsplus:lunarsight", { table = false, loot = false, trade = false } ]
 ]
 disabledEnchantments = [  ]
 
