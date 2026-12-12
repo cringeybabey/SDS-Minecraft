@@ -60,6 +60,10 @@
 
 - rebalance trident
 
+- emoji mods
+
+- re-review old github project for stuff to add
+
 - re-check out kinetic protection, lunar sight
 
 - find knockback protection with the best name
