@@ -1,18 +1,6 @@
 # SDS-Minecraft
 
-- You can sort your inventory with the sort button (looks like a z), or by pressing "R".
-
-- You can dump your inventory into a chest with the move all button (up arrow), or by pressing "Shift+R".
-
-- Bows, crossbows, and shields can be plated with netherrite. This doesn't affect their stats other than their durability.
-
-- Bows have a "perfect shot" window, which will deal a critical hit if you time it right (notice the experience bar while firing).
-
-- Sneaking to hide from mobs is significantly more effective than in vanilla.
-
-- You don't need an arrow in your inventory for infinity.
-
-- Press "Y" to open the female gender menu if you want to give your character boobs.
+### Horses: 
 
 - Craft copper horns to call your horse to wherever you are.
 
@@ -20,15 +8,39 @@
 
 - Horses will not wander too far from the position you got off them, even if you don't tie them to a fence.
 
-- Minecarts and ladders climbing are faster, use them!
+### Combat:
 
-- Sealed spaces trap heat. This can be used with a glass roof to make a greenhouse with which you can grow crops in winter.
+- Bows, crossbows, and shields can be plated with netherrite. This doesn't affect their stats other than their durability.
+
+- Bows have a "perfect shot" window, which will deal a critical hit if you time it right (notice the experience bar while firing).
+
+- You can parry a projectile and with a shield and send it flying back to its target by blocking at the right time.
+
+- Axes can be thrown with the crippling throw enchantment. Press the ability key (default "R") to recall it.
+
+- You don't need an arrow in your inventory for infinity.
+
+- Sneaking to hide from mobs is significantly more effective than in vanilla.
+
+### Balancing:
+
+- Minecarts and ladders climbing are faster, use them!
 
 - Mobs have been rebalanced: Zombies move faster, skeletons have less health, and the creaking is significantly more dangerous.
 
+### Interface
+
 - You can reroll enchantments by clicking the icon in the enchanting table interface where the book normally is.
 
-- You can parry a projectile and with a shield and send it flying back to its target by blocking at the right time.
+- You can sort your inventory with the sort button (looks like a z), or by pressing "R".
+
+- You can dump your inventory into a chest with the move all button (up arrow), or by pressing "Shift+R".
+
+- Press "Y" to open the female gender menu if you want to give your character boobs.
+
+### Misc.
+
+- Sealed spaces trap heat. This can be used with a glass roof to make a greenhouse with which you can grow crops in winter.
 
 ## TODO
 
@@ -44,6 +56,8 @@
 
 - hoe enchants
 
+- rebalance trident
+
 
 kinetic protection, lunar sight
 
@@ -57,4 +71,14 @@ void step is pretty cool https://modrinth.com/datapack/moreenchantments
 
 better fog
 
-remove unused enchant mods
+check out other enchant mods
+
+## VanillaTweaks reference:
+
+- Alternate textures: https://vanillatweaks.net/share#6yLeJu
+
+- Unobtrusive fire and shields: https://vanillatweaks.net/share#3GMR4H
+
+- UI tweaks: https://vanillatweaks.net/share#YcDy1r
+
+- Fixes: https://vanillatweaks.net/share#vFiGwR

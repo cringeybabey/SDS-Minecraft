@@ -1,0 +1,15 @@
+{
+    shaderDream: {
+        theme: "aquaDreams"
+    },
+    snow: {
+        dustedSnow: "enabled",
+        sideSnow: "enabled",
+        snowyPlants: "enabled"
+    },
+    rain: {
+        density: "drizzle",
+        legacy: false,
+        mist: "enabled"
+    }
+}
