@@ -1,0 +1,29 @@
+filename = 'easymagic-v26.3.1-mc26.3.x+fabric.jar'
+name = 'Easy Magic'
+side = 'both'
+x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-mc-versions = [ '26.3' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '26.3.1'
+
+[download]
+hash = 'f2de64daa2b5f9ddd93f3147e0ff6a6ebecff7f4a9758a2e80f9d3170cf22ac6569603bda0fcdef52314cf2306c15ac15eda8a0199a8b03089fece8beffc594d'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/9hx3AbJM/versions/74oaolkD/easymagic-v26.3.1-mc26.3.x%2Bfabric.jar'
+
+[update.modrinth]
+mod-id = '9hx3AbJM'
+version = '74oaolkD'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'ohNO6lps'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'P7dR8mSH'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'QAGBst4M'
+type = 'REQUIRED'
