@@ -26,7 +26,7 @@
 
 ### Balancing:
 
-- Minecarts and ladders climbing are faster, use them!
+- Minecarts and ladder climbing are faster, use them!
 
 - Mobs have been rebalanced: Zombies move faster, skeletons have less health, and the creaking is significantly more dangerous.
 
@@ -54,7 +54,7 @@
 
 - craftable saddles, faster obsidian mining, faster cobweb mining, craftable cobwebs
 
-- joy of painting, biomes o plenty for nethern, banner capes, stalker creepers, astrocraft, farmer's delight, capes
+- biomes o plenty for nether, banner capes, stalker creepers, capes
 
 - snow real magic and compat?
 
@@ -77,6 +77,8 @@
 - better fog
 
 - check out other enchant mods
+
+- get netherrite shield out of the way
 
 ## VanillaTweaks reference:
 
