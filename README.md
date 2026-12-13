@@ -49,6 +49,7 @@
 - get netherrite shield out of the way
 
 - ship controls
+  - rearm and disable reacharound toggle
 
 - check out performance stuff
 
