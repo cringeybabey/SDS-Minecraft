@@ -1,6 +1,6 @@
 {
-  "minScale": 0.91,
-  "maxScale": 1.09,
+  "minScale": 0.89,
+  "maxScale": 1.11,
   "affectPlayer": false,
   "shouldScaleHealth": false,
   "shouldScaleDamage": false
