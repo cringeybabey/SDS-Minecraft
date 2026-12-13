@@ -1,0 +1,18 @@
+filename = 'shut-up-realms-1.0.3+26.1.jar'
+name = 'shut up realms'
+side = 'client'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'quilt', 'fabric' ]
+x-prismlauncher-mc-versions = [ '26.1', '26.1.1', '26.1.2', '26.2', '26.3', '26.4' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.0.3+26.1'
+
+[download]
+hash = '1e39b23b7ceef909aa1a021058a3dbd88a6554a018841b0bd8fa39f9095b449ffa00fd8e7796bcd2838b0437af153983d602ee3bb92d5c976e779d5446f928bd'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/esvER4Ln/versions/CSL1wWEI/shut-up-realms-1.0.3%2B26.1.jar'
+
+[update.modrinth]
+mod-id = 'esvER4Ln'
+version = 'CSL1wWEI'
