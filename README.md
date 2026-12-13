@@ -46,21 +46,27 @@
 
 ## TODO
 
+- get netherrite shield out of the way
+
+- ship controls
+
+- check out performance stuff
+
 - add title screen thing so people know it's working
 
 - datapacks and store advancement edits to datapack for server
 
-- add snuffles and add to terralith biomes
-
-- craftable saddles, faster obsidian mining, faster cobweb mining, craftable cobwebs
-
-- biomes o plenty for nether, banner capes, stalker creepers, capes
-
-- snow real magic and compat?
+- add snuffles to terralith biomes
 
 - hoe enchants
 
 - rebalance trident
+
+- snow real magic and compat?
+
+- craftable saddles, faster obsidian mining, faster cobweb mining, craftable cobwebs
+
+- biomes o plenty for nether, banner capes, stalker creepers, capes
 
 - emoji mods
 
@@ -77,8 +83,6 @@
 - better fog
 
 - check out other enchant mods
-
-- get netherrite shield out of the way
 
 ## VanillaTweaks reference:
 
