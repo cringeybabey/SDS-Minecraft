@@ -2,6 +2,8 @@
 
 ### Horses: 
 
+- Horses are faster and generally less annoying
+
 - Craft copper horns to call your horse to wherever you are.
 
 - Look at a horse with a carrot out to see its stats.
