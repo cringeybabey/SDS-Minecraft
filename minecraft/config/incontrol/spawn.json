@@ -27,53 +27,53 @@
     "mob": "minecraft:zombie",
     "when": "finalize",
     "result": "default",
-    "speedmultiply": 1.23
+    "speedmultiply": 1.25
   },
   {
     "mob": "minecraft:husk",
     "when": "finalize",
     "result": "default",
-    "speedmultiply": 1.23
+    "speedmultiply": 1.25
   },
   {
     "mob": "minecraft:zombie_villager",
     "when": "finalize",
     "result": "default",
-    "speedmultiply": 1.23
+    "speedmultiply": 1.25
   },
   {
     "mob": "minecraft:zombie",
     "baby": true,
     "when": "onjoin",
     "result": "default",
-    "speedmultiply": 0.62
+    "speedmultiply": 0.63
   },
   {
     "mob": "minecraft:husk",
     "baby": true,
     "when": "onjoin",
     "result": "default",
-    "speedmultiply": 0.62
+    "speedmultiply": 0.63
   },
   {
     "mob": "minecraft:zombie_villager",
     "baby": true,
     "when": "onjoin",
     "result": "default",
-    "speedmultiply": 0.62
+    "speedmultiply": 0.63
   },
   {
     "mob": "minecraft:zombified_piglin",
     "when": "finalize",
     "result": "default",
-    "speedmultiply": 1.13
+    "speedmultiply": 1.14
   },
   {
     "mob": "minecraft:zombified_piglin",
     "baby": true,
     "when": "onjoin",
     "result": "default",
-    "speedmultiply": 0.75
+    "speedmultiply": 0.76
   },
   {
     "mob": "minecraft:zombie_horse",

@@ -49,7 +49,7 @@
 - get netherrite shield out of the way
 
 - ship controls
-  - rearm and disable reacharound toggle
+  - rearm action key, disable reacharound toggle, voice chat
 
 - check out performance stuff
 
