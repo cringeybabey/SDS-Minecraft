@@ -1,0 +1,18 @@
+filename = 'snuffles-1.8.0+26.3.jar'
+name = 'Snuffles (Fabric)'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-mc-versions = [ '26.3' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.8.0+26.3'
+
+[download]
+hash = 'e7099d28f5efebfe81250eb2792adde9418fe145b27dafe4cd87beef599c3ce5567817f35a3eb7d3aadf61a242c9c35d17b8f6a2ae25d9a48a91ad2a4870a6ed'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/nUsNRn4i/versions/4bQBmBFe/snuffles-1.8.0%2B26.3.jar'
+
+[update.modrinth]
+mod-id = 'nUsNRn4i'
+version = '4bQBmBFe'
