@@ -1,20 +1,20 @@
-filename = 'Drip Sounds-0.6.3+26.3-Fabric.jar'
+filename = 'Drip Sounds-0.6.4+26.3-Fabric.jar'
 name = 'Drip Sounds'
-side = 'client'
+side = ''
 x-prismlauncher-loaders = [ 'fabric' ]
 x-prismlauncher-mc-versions = [ '26.3' ]
-x-prismlauncher-release-type = 'beta'
-x-prismlauncher-version-number = '0.6.3+26.3-fabric'
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '0.6.4+26.3-fabric'
 
 [download]
-hash = 'd8da93003f109aaa0d55a3705f8c32f60a1f51ea722a2c329b770ad0b1c4d847e493ae39b60db34c23f04ecfcb48030f4d037de0973186666d690e28e681d790'
+hash = 'c8bc647a0e328be80be6cb116a6225ff0e838f030a6421371264875c84a883426525b01bb482157fd76322086e39b39f0c7cc2d0f8d5c7b53b251ff58fb93df2'
 hash-format = 'sha512'
 mode = 'url'
-url = 'https://cdn.modrinth.com/data/T8MMXTpr/versions/jKfe2bIe/Drip Sounds-0.6.3%2B26.3-Fabric.jar'
+url = 'https://cdn.modrinth.com/data/T8MMXTpr/versions/4ZzTcmnQ/Drip Sounds-0.6.4%2B26.3-Fabric.jar'
 
 [update.modrinth]
 mod-id = 'T8MMXTpr'
-version = 'jKfe2bIe'
+version = '4ZzTcmnQ'
 
 [[x-prismlauncher-dependencies]]
 addonId = 'mOgUt4GM'

@@ -1,0 +1,18 @@
+filename = 'xercapaint-26.3-1.0.0.jar'
+name = 'Joy of Painting'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-mc-versions = [ '26.3' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '26.3-1.0.0'
+
+[download]
+hash = 'f7e40240397835031a25f4525ce555f99244866b539d6d43da1c95fe8df0442dcf5edb33c37d1d11c821a10ea98c85efa56985a6fd764b4a4d742533670f637d'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/YOs4tZea/versions/b3mmPssP/xercapaint-26.3-1.0.0.jar'
+
+[update.modrinth]
+mod-id = 'YOs4tZea'
+version = 'b3mmPssP'

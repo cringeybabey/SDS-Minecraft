@@ -1,20 +1,20 @@
-filename = 'sodium-shadowy-path-blocks-fabric-8.0.0.jar'
-name = 'Sodium Shadowy Path Blocks (SSPB)'
-side = 'both'
+filename = 'sodium-shadowy-path-blocks-fabric-8.1.0.jar'
+name = 'Sodium Shadowy Path Blocks'
+side = ''
 x-prismlauncher-loaders = [ 'quilt', 'fabric' ]
-x-prismlauncher-mc-versions = [ '26.3' ]
+x-prismlauncher-mc-versions = [ '26.3', '26.4' ]
 x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = '8.0.0-fabric'
+x-prismlauncher-version-number = '8.1.0-fabric'
 
 [download]
-hash = '20525c70a74242ef182e48ed16077f768a0f4d6b4b4ca6fd8cffcd93866c217de7d61af0c7cfe63c7330e0fd7c8ad6bb6c6b1fcc3605a59f9229e20718f4a0ee'
+hash = '7dee505670df2564f42cb14147c8b0d0ac90c7a8858ef6a4caa73a1cd5557fe452050c558e87b1e5b854b6ce0fabde67bc9853abd1bd07fcfc3048dca00cab2b'
 hash-format = 'sha512'
 mode = 'url'
-url = 'https://cdn.modrinth.com/data/EIa1eiMm/versions/gobiZrtK/sodium-shadowy-path-blocks-fabric-8.0.0.jar'
+url = 'https://cdn.modrinth.com/data/EIa1eiMm/versions/EQRZPfUE/sodium-shadowy-path-blocks-fabric-8.1.0.jar'
 
 [update.modrinth]
 mod-id = 'EIa1eiMm'
-version = 'gobiZrtK'
+version = 'EQRZPfUE'
 
 [[x-prismlauncher-dependencies]]
 addonId = 'AANobbMI'
