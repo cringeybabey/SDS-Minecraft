@@ -1,18 +1,18 @@
-filename = 'easy_mob_spawn_control-1.8.0.jar'
+filename = 'easy_mob_spawn_control-1.8.1.jar'
 name = 'Easy Mob Spawn Control'
-side = 'both'
+side = ''
 x-prismlauncher-dependencies = []
 x-prismlauncher-loaders = [ 'fabric' ]
 x-prismlauncher-mc-versions = [ '26.3' ]
 x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = '1.8.0'
+x-prismlauncher-version-number = '1.8.1'
 
 [download]
-hash = '3b8cafcbc21ccc68655c7ee855e2df58d5ac9b40d27cd027796f07496b13c11eb811d13811846737f3ab2d6e960b14d952b39958b8d93943e305e95761fcc8cd'
+hash = '779cc3886f9789f53df37debb4e7288a82c132cfd44cc8d9b3d5732428730aecc176bf07c260f3dc3583ffe3ac05c5c97ea001098ed959ea5ddca48c79847a66'
 hash-format = 'sha512'
 mode = 'url'
-url = 'https://cdn.modrinth.com/data/pTXV6gwq/versions/oHExoYhk/easy_mob_spawn_control-1.8.0.jar'
+url = 'https://cdn.modrinth.com/data/pTXV6gwq/versions/CEN4w5pY/easy_mob_spawn_control-1.8.1.jar'
 
 [update.modrinth]
 mod-id = 'pTXV6gwq'
-version = 'oHExoYhk'
+version = 'CEN4w5pY'
