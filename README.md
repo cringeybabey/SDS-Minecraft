@@ -16,7 +16,7 @@
 
 - Bows have a "perfect shot" window, which will deal a critical hit if you time it right (notice the experience bar while firing).
 
-- You can parry a projectile and with a shield and send it flying back to its target by blocking at the right time.
+- You can parry a projectile with a shield and send it flying back to its target by blocking at the right time.
 
 - Axes can be thrown with the crippling throw enchantment. Press the ability key (default "R") to recall it.
 
@@ -38,19 +38,13 @@
 
 - You can dump your inventory into a chest with the move all button (up arrow), or by pressing "Shift+R".
 
-- Press "Y" to open the female gender menu if you want to give your character boobs.
-
 ### Misc.
 
 - Sealed spaces trap heat. This can be used with a glass roof to make a greenhouse with which you can grow crops in winter.
 
 ## TODO
 
-- check out performance stuff
-
 - add title screen thing so people know it's working
-
-- datapacks and store advancement edits to datapack for server
 
 - add snuffles to terralith biomes
 
