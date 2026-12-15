@@ -1,0 +1,34 @@
+{
+    "components": [
+        {
+            "cachedName": "Minecraft",
+            "cachedRequires": [
+                {
+                    "suggests": "3.4.3",
+                    "uid": "org.lwjgl3"
+                }
+            ],
+            "cachedVersion": "26.3",
+            "important": true,
+            "uid": "net.minecraft",
+            "version": "26.3"
+        },
+        {
+            "cachedConflicts": [
+                {
+                    "uid": "net.fabricmc.intermediary"
+                }
+            ],
+            "cachedName": "Fabric Loader",
+            "cachedRequires": [
+                {
+                    "uid": "net.fabricmc.intermediary"
+                }
+            ],
+            "cachedVersion": "0.20.1",
+            "uid": "net.fabricmc.fabric-loader",
+            "version": "0.20.1"
+        }
+    ],
+    "formatVersion": 1
+}
