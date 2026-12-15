@@ -1,0 +1,25 @@
+filename = 'rightclickharvest-fabric-4.7.2-26.3.x.jar'
+name = 'RightClickHarvest'
+side = 'server'
+x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-mc-versions = [ '26.3' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '4.7.2+26.3.x'
+
+[download]
+hash = '1e835494b4ca6911283b8b64406be8d0bea61450d2f5d50f683c671fe6698247ab6fee8fdf746eceaef0b2de2f5d5cdab49a29be433eeb6021c8be7282bac2dd'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/Cnejf5xM/versions/UDkHxLtI/rightclickharvest-fabric-4.7.2-26.3.x.jar'
+
+[update.modrinth]
+mod-id = 'Cnejf5xM'
+version = 'UDkHxLtI'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'P7dR8mSH'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'IYY9Siz8'
+type = 'REQUIRED'

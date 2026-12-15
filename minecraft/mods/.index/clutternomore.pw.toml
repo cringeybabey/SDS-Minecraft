@@ -1,35 +1,27 @@
-filename = 'clutternomore-fabric-3.1.5+26.3.jar'
+filename = 'clutternomore-fabric-3.1.6+26.3.jar'
 name = 'Clutter No More'
-side = 'both'
+side = ''
 x-prismlauncher-loaders = [ 'fabric' ]
 x-prismlauncher-mc-versions = [ '26.3' ]
 x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = '3.1.5+26.3-fabric'
+x-prismlauncher-version-number = '3.1.6+26.3-fabric'
 
 [download]
-hash = 'a54e90c059967af37d6b059f9e71fa8cd0c1402371100ebbf4408aac56c739ba3468251604e43117dd561ca26292aab373cee68abf8211d5e5feffe9d271f3fb'
+hash = '6ef1828e9f4e7bee6cbcadeb3786478089ea794c09003bfd07d38cd57f7b4315909459403669408669b66f62d27866982dff9a46d7964f8996ca710c1622f5a3'
 hash-format = 'sha512'
 mode = 'url'
-url = 'https://cdn.modrinth.com/data/ewyjbmG4/versions/QIlwPsdB/clutternomore-fabric-3.1.5%2B26.3.jar'
+url = 'https://cdn.modrinth.com/data/ewyjbmG4/versions/fammUTE9/clutternomore-fabric-3.1.6%2B26.3.jar'
 
 [update.modrinth]
 mod-id = 'ewyjbmG4'
-version = 'QIlwPsdB'
-
-[[x-prismlauncher-dependencies]]
-addonId = '5VolwT6c'
-type = 'OPTIONAL'
-
-[[x-prismlauncher-dependencies]]
-addonId = 'P7dR8mSH'
-type = 'REQUIRED'
+version = 'fammUTE9'
 
 [[x-prismlauncher-dependencies]]
 addonId = 'osYR3F5j'
 type = 'OPTIONAL'
 
 [[x-prismlauncher-dependencies]]
-addonId = 'aC3cM3Vq'
+addonId = 'mOgUt4GM'
 type = 'OPTIONAL'
 
 [[x-prismlauncher-dependencies]]
@@ -37,9 +29,17 @@ addonId = 'DOUdJVEm'
 type = 'OPTIONAL'
 
 [[x-prismlauncher-dependencies]]
+addonId = 'P7dR8mSH'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '5VolwT6c'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
 addonId = 'u6dRKJwZ'
 type = 'OPTIONAL'
 
 [[x-prismlauncher-dependencies]]
-addonId = 'mOgUt4GM'
+addonId = 'aC3cM3Vq'
 type = 'OPTIONAL'
