@@ -1,0 +1,252 @@
+{
+  "version": 1,
+  "tabs": {
+    "eclipticseasons:main/base": {
+      "background": "minecraft:textures/gui/advancements/backgrounds/husbandry.png",
+      "index": 5,
+      "deleted": true,
+      "roots": [
+        "eclipticseasons:main/base"
+      ]
+    },
+    "biomesoplenty:biomesoplenty/root": {
+      "background": "biomesoplenty:textures/gui/advancements/backgrounds/biomesoplenty.png",
+      "index": 5,
+      "deleted": true,
+      "roots": [
+        "biomesoplenty:biomesoplenty/root"
+      ]
+    },
+    "minecraft:adventure/root": {}
+  },
+  "deleted_advancements": {
+    "eclipticseasons:main/base": {
+      "owner": "eclipticseasons:main/base",
+      "tab": "eclipticseasons:main/base",
+      "title": "{\"translate\":\"advancement.eclipticseasons.base\"}",
+      "icon": "eclipticseasons:calendar"
+    },
+    "eclipticseasons:main/root": {
+      "owner": "eclipticseasons:main/base",
+      "tab": "eclipticseasons:main/base",
+      "title": "{\"translate\":\"advancement.eclipticseasons.root\"}",
+      "icon": "minecraft:wildflowers"
+    },
+    "eclipticseasons:main/heat_stroke": {
+      "owner": "eclipticseasons:main/base",
+      "tab": "eclipticseasons:main/base",
+      "title": "{\"translate\":\"advancement.eclipticseasons.heat_stroke\"}",
+      "icon": "minecraft:magma_block"
+    },
+    "eclipticseasons:main/quest": {
+      "owner": "eclipticseasons:main/base",
+      "tab": "eclipticseasons:main/base",
+      "title": "{\"translate\":\"advancement.eclipticseasons.quest\"}",
+      "icon": "minecraft:exposed_copper_lantern"
+    },
+    "eclipticseasons:quests/autumn_start": {
+      "owner": "eclipticseasons:main/base",
+      "tab": "eclipticseasons:main/base",
+      "title": "{\"translate\":\"advancement.eclipticseasons.autumn_start\"}",
+      "icon": "minecraft:pumpkin_seeds"
+    },
+    "eclipticseasons:quests/winter_start": {
+      "owner": "eclipticseasons:main/base",
+      "tab": "eclipticseasons:main/base",
+      "title": "{\"translate\":\"advancement.eclipticseasons.winter_start\"}",
+      "icon": "minecraft:snowball"
+    },
+    "eclipticseasons:quests/autumn_harvest": {
+      "owner": "eclipticseasons:main/base",
+      "tab": "eclipticseasons:main/base",
+      "title": "{\"translate\":\"advancement.eclipticseasons.autumn_harvest\"}",
+      "icon": "minecraft:pumpkin"
+    },
+    "eclipticseasons:main/green_house": {
+      "owner": "eclipticseasons:main/base",
+      "tab": "eclipticseasons:main/base",
+      "title": "{\"translate\":\"advancement.eclipticseasons.green_house\"}",
+      "icon": "eclipticseasons:growth_detector"
+    },
+    "eclipticseasons:quests/autumn_seed": {
+      "owner": "eclipticseasons:main/base",
+      "tab": "eclipticseasons:main/base",
+      "title": "{\"translate\":\"advancement.eclipticseasons.autumn_seed\"}",
+      "icon": "minecraft:pumpkin_seeds"
+    },
+    "eclipticseasons:quests/autumn_carved_pumpkin": {
+      "owner": "eclipticseasons:main/base",
+      "tab": "eclipticseasons:main/base",
+      "title": "{\"translate\":\"advancement.eclipticseasons.autumn_carved_pumpkin\"}",
+      "icon": "minecraft:carved_pumpkin"
+    },
+    "eclipticseasons:quests/spring_start": {
+      "owner": "eclipticseasons:main/base",
+      "tab": "eclipticseasons:main/base",
+      "title": "{\"translate\":\"advancement.eclipticseasons.spring_start\"}",
+      "icon": "minecraft:wheat_seeds"
+    },
+    "eclipticseasons:quests/summer_start": {
+      "owner": "eclipticseasons:main/base",
+      "tab": "eclipticseasons:main/base",
+      "title": "{\"translate\":\"advancement.eclipticseasons.summer_start\"}",
+      "icon": "minecraft:melon_seeds"
+    },
+    "eclipticseasons:quests/summer_harvest": {
+      "owner": "eclipticseasons:main/base",
+      "tab": "eclipticseasons:main/base",
+      "title": "{\"translate\":\"advancement.eclipticseasons.summer_harvest\"}",
+      "icon": "minecraft:melon"
+    },
+    "eclipticseasons:quests/spring_harvest": {
+      "owner": "eclipticseasons:main/base",
+      "tab": "eclipticseasons:main/base",
+      "title": "{\"translate\":\"advancement.eclipticseasons.spring_harvest\"}",
+      "icon": "minecraft:wheat"
+    },
+    "eclipticseasons:quests/winter_harvest": {
+      "owner": "eclipticseasons:main/base",
+      "tab": "eclipticseasons:main/base",
+      "title": "{\"translate\":\"advancement.eclipticseasons.winter_harvest\"}",
+      "icon": "minecraft:powder_snow_bucket"
+    },
+    "eclipticseasons:quests/autumn_jack_o_lantern": {
+      "owner": "eclipticseasons:main/base",
+      "tab": "eclipticseasons:main/base",
+      "title": "{\"translate\":\"advancement.eclipticseasons.autumn_jack_o_lantern\"}",
+      "icon": "minecraft:jack_o_lantern"
+    },
+    "eclipticseasons:quests/autumn_pumpkin_pie": {
+      "owner": "eclipticseasons:main/base",
+      "tab": "eclipticseasons:main/base",
+      "title": "{\"translate\":\"advancement.eclipticseasons.autumn_pumpkin_pie\"}",
+      "icon": "minecraft:pumpkin_pie"
+    },
+    "eclipticseasons:quests/summer_melon_slice": {
+      "owner": "eclipticseasons:main/base",
+      "tab": "eclipticseasons:main/base",
+      "title": "{\"translate\":\"advancement.eclipticseasons.summer_melon_slice\"}",
+      "icon": "minecraft:melon_slice"
+    },
+    "eclipticseasons:quests/spring_feed": {
+      "owner": "eclipticseasons:main/base",
+      "tab": "eclipticseasons:main/base",
+      "title": "{\"translate\":\"advancement.eclipticseasons.spring_feed\"}",
+      "icon": "minecraft:white_wool"
+    },
+    "eclipticseasons:quests/winter_campfire": {
+      "owner": "eclipticseasons:main/base",
+      "tab": "eclipticseasons:main/base",
+      "title": "{\"translate\":\"advancement.eclipticseasons.winter_campfire\"}",
+      "icon": "minecraft:campfire"
+    },
+    "eclipticseasons:quests/spring_seed": {
+      "owner": "eclipticseasons:main/base",
+      "tab": "eclipticseasons:main/base",
+      "title": "{\"translate\":\"advancement.eclipticseasons.spring_seed\"}",
+      "icon": "minecraft:wheat_seeds"
+    },
+    "eclipticseasons:quests/winter_milk": {
+      "owner": "eclipticseasons:main/base",
+      "tab": "eclipticseasons:main/base",
+      "title": "{\"translate\":\"advancement.eclipticseasons.winter_milk\"}",
+      "icon": "minecraft:milk_bucket"
+    },
+    "eclipticseasons:quests/summer_seed": {
+      "owner": "eclipticseasons:main/base",
+      "tab": "eclipticseasons:main/base",
+      "title": "{\"translate\":\"advancement.eclipticseasons.summer_seed\"}",
+      "icon": "minecraft:melon_seeds"
+    },
+    "eclipticseasons:quests/summer_glistering_melon_slice": {
+      "owner": "eclipticseasons:main/base",
+      "tab": "eclipticseasons:main/base",
+      "title": "{\"translate\":\"advancement.eclipticseasons.summer_glistering_melon_slice\"}",
+      "icon": "minecraft:gold_nugget"
+    },
+    "eclipticseasons:quests/summer_eat_glistering_melon_slice": {
+      "owner": "eclipticseasons:main/base",
+      "tab": "eclipticseasons:main/base",
+      "title": "{\"translate\":\"advancement.eclipticseasons.summer_eat_glistering_melon_slice\"}",
+      "icon": "minecraft:glistering_melon_slice"
+    },
+    "eclipticseasons:quests/winter_carpet": {
+      "owner": "eclipticseasons:main/base",
+      "tab": "eclipticseasons:main/base",
+      "title": "{\"translate\":\"advancement.eclipticseasons.winter_carpet\"}",
+      "icon": "minecraft:white_carpet"
+    },
+    "eclipticseasons:quests/spring_bread": {
+      "owner": "eclipticseasons:main/base",
+      "tab": "eclipticseasons:main/base",
+      "title": "{\"translate\":\"advancement.eclipticseasons.spring_bread\"}",
+      "icon": "minecraft:bread"
+    },
+    "eclipticseasons:quests/spring_hay": {
+      "owner": "eclipticseasons:main/base",
+      "tab": "eclipticseasons:main/base",
+      "title": "{\"translate\":\"advancement.eclipticseasons.spring_hay\"}",
+      "icon": "minecraft:hay_block"
+    },
+    "eclipticseasons:quests/winter_cake": {
+      "owner": "eclipticseasons:main/base",
+      "tab": "eclipticseasons:main/base",
+      "title": "{\"translate\":\"advancement.eclipticseasons.winter_cake\"}",
+      "icon": "minecraft:cake"
+    },
+    "biomesoplenty:biomesoplenty/root": {
+      "owner": "biomesoplenty:biomesoplenty/root",
+      "tab": "biomesoplenty:biomesoplenty/root",
+      "title": "{\"translate\":\"advancements.biomesoplenty.root.title\"}",
+      "icon": "biomesoplenty:fir_sapling"
+    },
+    "biomesoplenty:biomesoplenty/all_biomes": {
+      "owner": "biomesoplenty:biomesoplenty/root",
+      "tab": "biomesoplenty:biomesoplenty/root",
+      "title": "{\"translate\":\"advancements.biomesoplenty.all_biomes.title\"}",
+      "icon": "biomesoplenty:bop_icon"
+    }
+  },
+  "derived_presentation": {
+    "eclipticseasons:main/base": {
+      "title": "Ecliptic Seasons",
+      "icon": "eclipticseasons:calendar",
+      "background": "minecraft:textures/gui/advancements/backgrounds/husbandry.png"
+    },
+    "farmersdelight:main/root": {
+      "title": "Farmer\u0027s Delight",
+      "icon": "farmersdelight:cooking_pot",
+      "background": "minecraft:textures/block/bricks.png"
+    },
+    "minecraft:story/root": {
+      "title": "Minecraft",
+      "icon": "minecraft:grass_block",
+      "background": "minecraft:textures/gui/advancements/backgrounds/stone.png"
+    },
+    "minecraft:adventure/root": {
+      "title": "Adventure",
+      "icon": "minecraft:map",
+      "background": "minecraft:textures/gui/advancements/backgrounds/adventure.png"
+    },
+    "minecraft:husbandry/root": {
+      "title": "Husbandry",
+      "icon": "minecraft:hay_block",
+      "background": "minecraft:textures/gui/advancements/backgrounds/husbandry.png"
+    },
+    "minecraft:nether/root": {
+      "title": "Nether",
+      "icon": "minecraft:red_nether_bricks",
+      "background": "minecraft:textures/gui/advancements/backgrounds/nether.png"
+    },
+    "minecraft:end/root": {
+      "title": "The End",
+      "icon": "minecraft:end_stone",
+      "background": "minecraft:textures/gui/advancements/backgrounds/end.png"
+    },
+    "biomesoplenty:biomesoplenty/root": {
+      "title": "Biomes O\u0027 Plenty",
+      "icon": "biomesoplenty:fir_sapling",
+      "background": "biomesoplenty:textures/gui/advancements/backgrounds/biomesoplenty.png"
+    }
+  }
+}
