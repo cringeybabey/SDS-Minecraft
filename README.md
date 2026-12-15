@@ -46,11 +46,6 @@
 
 ## TODO
 
-- get netherrite shield out of the way
-
-- ship controls
-  - rearm action key, disable reacharound toggle, voice chat
-
 - check out performance stuff
 
 - add title screen thing so people know it's working
@@ -67,11 +62,7 @@
 
 - craftable saddles, faster obsidian mining, faster cobweb mining, craftable cobwebs
 
-- biomes o plenty for nether, banner capes, stalker creepers, capes
-
-- emoji mods
-
-- re-review old github project for stuff to add
+- banner capes, stalker creepers, capes
 
 - re-check out kinetic protection, lunar sight
 
