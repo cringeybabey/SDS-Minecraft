@@ -1,5 +1,13 @@
 # SDS-Minecraft
 
+### Paintings:
+
+- Throw an egg at a painting to get started painting your own painting.
+
+### Phones:
+
+- 
+
 ### Horses: 
 
 - Horses are faster and generally less annoying
@@ -24,7 +32,7 @@
 
 - Sneaking to hide from mobs is significantly more effective than in vanilla.
 
-### Balancing:
+### Balancing
 
 - Minecarts and ladder climbing are faster, use them!
 
@@ -43,6 +51,14 @@
 - Sealed spaces trap heat. This can be used with a glass roof to make a greenhouse with which you can grow crops in winter.
 
 ## TODO
+
+- things we lost in forge port:
+  - snuffles
+  - joy of painting
+  - faster minecarts
+  - cool night skies
+  - faster boats with no ice boats
+  - naturalsizes
 
 - add title screen thing so people know it's working
 
