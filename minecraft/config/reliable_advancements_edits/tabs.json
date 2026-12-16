@@ -17,7 +17,31 @@
         "biomesoplenty:biomesoplenty/root"
       ]
     },
-    "minecraft:adventure/root": {}
+    "minecraft:adventure/root": {},
+    "eclipticseasons:main/greenhouse_core_container": {
+      "background": "minecraft:textures/gui/advancements/backgrounds/stone.png",
+      "index": 5,
+      "deleted": true,
+      "roots": [
+        "eclipticseasons:main/greenhouse_core_container"
+      ]
+    },
+    "eclipticseasons:main/humidity_tank": {
+      "background": "minecraft:textures/gui/advancements/backgrounds/stone.png",
+      "index": 5,
+      "deleted": true,
+      "roots": [
+        "eclipticseasons:main/humidity_tank"
+      ]
+    },
+    "eclipticseasons:main/seasonal_prayer_scroll": {
+      "background": "minecraft:textures/gui/advancements/backgrounds/stone.png",
+      "index": 5,
+      "deleted": true,
+      "roots": [
+        "eclipticseasons:main/seasonal_prayer_scroll"
+      ]
+    }
   },
   "deleted_advancements": {
     "eclipticseasons:main/base": {
@@ -205,6 +229,42 @@
       "tab": "biomesoplenty:biomesoplenty/root",
       "title": "{\"translate\":\"advancements.biomesoplenty.all_biomes.title\"}",
       "icon": "biomesoplenty:bop_icon"
+    },
+    "eclipticseasons:main/greenhouse_core_container": {
+      "owner": "eclipticseasons:main/greenhouse_core_container",
+      "tab": "eclipticseasons:main/greenhouse_core_container",
+      "title": "{\"translate\":\"advancement.eclipticseasons.greenhouse_core_container\"}",
+      "icon": "eclipticseasons:greenhouse_core_container"
+    },
+    "eclipticseasons:quests/greenhouse_core": {
+      "owner": "eclipticseasons:main/greenhouse_core_container",
+      "tab": "eclipticseasons:main/greenhouse_core_container",
+      "title": "{\"translate\":\"advancement.eclipticseasons.greenhouse_core\"}",
+      "icon": "eclipticseasons:spring_greenhouse_essence"
+    },
+    "eclipticseasons:main/humidity_tank": {
+      "owner": "eclipticseasons:main/humidity_tank",
+      "tab": "eclipticseasons:main/humidity_tank",
+      "title": "{\"translate\":\"advancement.eclipticseasons.humidity_tank\"}",
+      "icon": "eclipticseasons:humidity_tank"
+    },
+    "eclipticseasons:main/dehumidifier": {
+      "owner": "eclipticseasons:main/humidity_tank",
+      "tab": "eclipticseasons:main/humidity_tank",
+      "title": "{\"translate\":\"advancement.eclipticseasons.dehumidifier\"}",
+      "icon": "eclipticseasons:dehumidifier"
+    },
+    "eclipticseasons:main/seasonal_prayer_scroll": {
+      "owner": "eclipticseasons:main/seasonal_prayer_scroll",
+      "tab": "eclipticseasons:main/seasonal_prayer_scroll",
+      "title": "{\"translate\":\"advancement.eclipticseasons.seasonal_prayer_scroll\"}",
+      "icon": "eclipticseasons:seasonal_prayer_scroll"
+    },
+    "eclipticseasons:main/seasonal_ritual": {
+      "owner": "eclipticseasons:main/seasonal_prayer_scroll",
+      "tab": "eclipticseasons:main/seasonal_prayer_scroll",
+      "title": "{\"translate\":\"advancement.eclipticseasons.seasonal_ritual\"}",
+      "icon": "eclipticseasons:spring_greenhouse_core"
     }
   },
   "derived_presentation": {
@@ -247,6 +307,18 @@
       "title": "Biomes O\u0027 Plenty",
       "icon": "biomesoplenty:fir_sapling",
       "background": "biomesoplenty:textures/gui/advancements/backgrounds/biomesoplenty.png"
+    },
+    "eclipticseasons:main/greenhouse_core_container": {
+      "title": "Out-of-Season Growing",
+      "icon": "eclipticseasons:greenhouse_core_container"
+    },
+    "eclipticseasons:main/humidity_tank": {
+      "title": "Increase Humidity",
+      "icon": "eclipticseasons:humidity_tank"
+    },
+    "eclipticseasons:main/seasonal_prayer_scroll": {
+      "title": "Seasonal Prayer Scroll",
+      "icon": "eclipticseasons:seasonal_prayer_scroll"
     }
   }
 }
