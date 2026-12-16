@@ -41,6 +41,20 @@
       "roots": [
         "eclipticseasons:main/seasonal_prayer_scroll"
       ]
+    },
+    "mcpaint:guide/root": {
+      "background": "minecraft:textures/block/white_wool.png",
+      "index": 5,
+      "deleted": true,
+      "roots": [
+        "mcpaint:guide/root"
+      ],
+      "positions": {
+        "mcpaint:guide/root": [
+          -27,
+          -26
+        ]
+      }
     }
   },
   "deleted_advancements": {
@@ -265,6 +279,84 @@
       "tab": "eclipticseasons:main/seasonal_prayer_scroll",
       "title": "{\"translate\":\"advancement.eclipticseasons.seasonal_ritual\"}",
       "icon": "eclipticseasons:spring_greenhouse_core"
+    },
+    "mcpaint:guide/root": {
+      "owner": "mcpaint:guide/root",
+      "tab": "mcpaint:guide/root",
+      "title": "{\"translate\":\"mcpaint.advancements.root.title\"}",
+      "icon": "minecraft:poisonous_potato"
+    },
+    "mcpaint:guide/apply_egg": {
+      "owner": "mcpaint:guide/root",
+      "tab": "mcpaint:guide/root",
+      "title": "{\"translate\":\"mcpaint.advancements.apply_egg.title\"}",
+      "icon": "minecraft:egg"
+    },
+    "mcpaint:guide/get_paint_bucket": {
+      "owner": "mcpaint:guide/root",
+      "tab": "mcpaint:guide/root",
+      "title": "{\"translate\":\"mcpaint.advancements.get_paint_bucket.title\"}",
+      "icon": "minecraft:lingering_potion"
+    },
+    "mcpaint:guide/save_work": {
+      "owner": "mcpaint:guide/root",
+      "tab": "mcpaint:guide/root",
+      "title": "{\"translate\":\"mcpaint.advancements.save_work.title\"}",
+      "icon": "minecraft:ender_chest"
+    },
+    "mcpaint:guide/load_work": {
+      "owner": "mcpaint:guide/root",
+      "tab": "mcpaint:guide/root",
+      "title": "{\"translate\":\"mcpaint.advancements.load_work.title\"}",
+      "icon": "minecraft:clock"
+    },
+    "mcpaint:guide/use_dye": {
+      "owner": "mcpaint:guide/root",
+      "tab": "mcpaint:guide/root",
+      "title": "{\"translate\":\"mcpaint.advancements.use_dye.title\"}",
+      "icon": "minecraft:yellow_dye"
+    },
+    "mcpaint:guide/delete_work": {
+      "owner": "mcpaint:guide/root",
+      "tab": "mcpaint:guide/root",
+      "title": "{\"translate\":\"mcpaint.advancements.delete_work.title\"}",
+      "icon": "minecraft:flint_and_steel"
+    },
+    "mcpaint:guide/paint_bucket_html": {
+      "owner": "mcpaint:guide/root",
+      "tab": "mcpaint:guide/root",
+      "title": "{\"translate\":\"mcpaint.advancements.paint_bucket_html.title\"}",
+      "icon": "minecraft:item_frame"
+    },
+    "mcpaint:guide/place_custom_painting": {
+      "owner": "mcpaint:guide/root",
+      "tab": "mcpaint:guide/root",
+      "title": "{\"translate\":\"mcpaint.advancements.place_custom_painting.title\"}",
+      "icon": "minecraft:item_frame"
+    },
+    "mcpaint:guide/set_glowing": {
+      "owner": "mcpaint:guide/root",
+      "tab": "mcpaint:guide/root",
+      "title": "{\"translate\":\"mcpaint.advancements.set_glowing.title\"}",
+      "icon": "minecraft:glow_ink_sac"
+    },
+    "mcpaint:guide/set_no_background": {
+      "owner": "mcpaint:guide/root",
+      "tab": "mcpaint:guide/root",
+      "title": "{\"translate\":\"mcpaint.advancements.set_no_background.title\"}",
+      "icon": "minecraft:item_frame"
+    },
+    "mcpaint:guide/custom_painting_lore": {
+      "owner": "mcpaint:guide/root",
+      "tab": "mcpaint:guide/root",
+      "title": "{\"translate\":\"mcpaint.advancements.custom_painting_lore.title\"}",
+      "icon": "minecraft:writable_book"
+    },
+    "mcpaint:guide/roll_custom_painting": {
+      "owner": "mcpaint:guide/root",
+      "tab": "mcpaint:guide/root",
+      "title": "{\"translate\":\"mcpaint.advancements.roll_custom_painting.title\"}",
+      "icon": "minecraft:compass"
     }
   },
   "derived_presentation": {
@@ -319,6 +411,11 @@
     "eclipticseasons:main/seasonal_prayer_scroll": {
       "title": "Seasonal Prayer Scroll",
       "icon": "eclipticseasons:seasonal_prayer_scroll"
+    },
+    "mcpaint:guide/root": {
+      "title": "MC Paint!",
+      "icon": "minecraft:poisonous_potato",
+      "background": "minecraft:textures/block/white_wool.png"
     }
   }
 }
