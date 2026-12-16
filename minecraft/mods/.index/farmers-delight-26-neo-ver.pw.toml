@@ -1,0 +1,18 @@
+filename = 'FarmersDelight-26.3-1.3.3-fix10.jar'
+name = "Farmer's Delight 26 Neo Ver"
+side = ''
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '26.3' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'FarmersDelight-26.3-1.3.3-fix10.jar'
+
+[download]
+hash = '3f06245b027dd0be1b08e89d8bfaed9a6d967adc'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9840462
+project-id = 1699768
