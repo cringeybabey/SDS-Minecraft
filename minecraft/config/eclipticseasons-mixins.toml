@@ -8,6 +8,7 @@ version = 4
 		MixinBlockState = true
 		MixinBlockStateBase = true
 		MixinLayeredCauldronBlock = true
+		MixinFallingBlock = true
 
 	[common.chunk]
 		MixinAccessorLevelChunkSection = true
@@ -25,6 +26,7 @@ version = 4
 	[common.entity]
 		MixinEntity = true
 		MixinLivingEntity = true
+		MixinWanderingTrader = true
 
 	[common.item]
 		MixinBoneMealItem = true
@@ -117,3 +119,61 @@ version = 4
 			ModelFactoryInvoker = true
 			ModelStoreAccessor = true
 			ModelFactoryModelBlockStatePairAccessor = true
+
+	[compat.neoforge]
+		BlockStateModelHooksAccessor = true
+		MixinIBlockExtension = true
+
+	[compat.sodium]
+		Mixin_ColorSource = true
+		Mixin_FoliageColorSource = true
+		MixinAbstractBlockRenderContext = true
+		MixinBlockRenderer = true
+		MixinBlockRenderTask = true
+		MixinClonedChunkSection = true
+		MixinDefaultModelEmitter = true
+		MixinLevelSlice = true
+		MixinNeoForgeModelAccess = true
+
+	[compat.iris]
+		MixinAbstractBlockRenderContext = true
+		MixinBiomeUniforms = true
+		MixinBlockRenderTask = true
+
+[client]
+	MixinClientClientLevel = true
+	MixinClientLevelChunk = true
+	MixinGameRenderer = true
+	MixinLocalPlayer = true
+	MixinMinecraftClient = true
+	MixinWeatherEffectRenderer = true
+
+	[client.biome]
+		MixinBiomeColors = true
+		MixinClientBiome = true
+
+	[client.block]
+		MixinBlockColors = true
+		MixinClientBlockState = true
+
+	[client.chunk]
+		MixinModelBlockRenderer = true
+		MixinRenderChunkRegion_IMapSlice = true
+		MixinSectionCompiler = true
+
+	[client.model]
+		MixinModelBakery = true
+		MixinModelManager = true
+		MixinTextureAtlasSprite = true
+
+		[client.model.material]
+			MixinBakedMaterial = true
+			MixinBakedQuad_MaterialInfo = true
+			MixinMaterialBaker = true
+			MixinTextureSlots = true
+
+	[client.particle]
+		MixinFallingDustParticleProvider = true
+
+	[client.sound]
+		MixinMusicManager = true

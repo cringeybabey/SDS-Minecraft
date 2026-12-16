@@ -70,6 +70,8 @@
 
 - check out other enchant mods
 
+- better days mob speed
+
 ## VanillaTweaks reference:
 
 - Alternate textures: https://vanillatweaks.net/share#6yLeJu

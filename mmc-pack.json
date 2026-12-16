@@ -1,6 +1,14 @@
 {
     "components": [
         {
+            "cachedName": "LWJGL 3",
+            "cachedVersion": "3.4.3",
+            "cachedVolatile": true,
+            "dependencyOnly": true,
+            "uid": "org.lwjgl3",
+            "version": "3.4.3"
+        },
+        {
             "cachedName": "Minecraft",
             "cachedRequires": [
                 {
@@ -16,18 +24,20 @@
         {
             "cachedConflicts": [
                 {
-                    "uid": "net.fabricmc.intermediary"
+                    "equals": "26.3",
+                    "uid": "net.minecraft"
                 }
             ],
-            "cachedName": "Fabric Loader",
+            "cachedName": "NeoForge",
             "cachedRequires": [
                 {
-                    "uid": "net.fabricmc.intermediary"
+                    "equals": "26.3",
+                    "uid": "net.minecraft"
                 }
             ],
-            "cachedVersion": "0.20.1",
-            "uid": "net.fabricmc.fabric-loader",
-            "version": "0.20.1"
+            "cachedVersion": "26.3.0.119",
+            "uid": "net.neoforged",
+            "version": "26.3.0.119"
         }
     ],
     "formatVersion": 1
