@@ -1,0 +1,18 @@
+filename = 'EclipticSeasons-26.3-neoforge-0.15.6.1.jar'
+name = 'Ecliptic Seasons'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '26.3' ]
+x-prismlauncher-release-type = 'beta'
+x-prismlauncher-version-number = '0.15.6.1'
+
+[download]
+hash = '1a6d346ad8e904ad0cdb06d2b2ccb6001b227ae57ef285ed62c4afc9a0bd14b3decd033f6d7cb7ae34b56f274a8e13fc29f90fa16bc376272fe90f0b0970da5f'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/ofdM7yJE/versions/7bKfmSg1/EclipticSeasons-26.3-neoforge-0.15.6.1.jar'
+
+[update.modrinth]
+mod-id = 'ofdM7yJE'
+version = '7bKfmSg1'

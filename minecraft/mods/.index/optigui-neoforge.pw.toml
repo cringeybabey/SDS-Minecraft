@@ -1,0 +1,18 @@
+filename = 'optigui-2.3.0-alpha.1+neoforge.26.3.jar'
+name = 'OptiGUI [Neoforge]'
+side = 'client'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '26.3' ]
+x-prismlauncher-release-type = 'alpha'
+x-prismlauncher-version-number = '2.3.0-alpha.1+neoforge.26.3'
+
+[download]
+hash = 'ab323c50cf5ba1ca74ab08d96f6a7355c76a977354a836f942e20f44018283b2a39babb9a31c229feeb48bc701408de0d7c1ef9bd43fc801d37f37e9f3174bb0'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/qSJpV7Of/versions/qRoaRXEr/optigui-2.3.0-alpha.1%2Bneoforge.26.3.jar'
+
+[update.modrinth]
+mod-id = 'qSJpV7Of'
+version = 'qRoaRXEr'

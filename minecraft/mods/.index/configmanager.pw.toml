@@ -1,0 +1,18 @@
+filename = 'ConfigManager-neoforge-26.3-1.1.6.jar'
+name = 'Config Manager'
+side = 'server'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '26.1.2', '26.2', '26.3' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.1.6'
+
+[download]
+hash = '8838637c3329707245008224865d029660203b607fa68fe8a2b01674d0236ef6c70ba54ba83f92c79a1b254ff1245950a93c42c8418976614a6de4566bd122e8'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/jlNms3Jp/versions/LMvVf2dE/ConfigManager-neoforge-26.3-1.1.6.jar'
+
+[update.modrinth]
+mod-id = 'jlNms3Jp'
+version = 'LMvVf2dE'
