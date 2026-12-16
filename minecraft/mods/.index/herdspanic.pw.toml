@@ -1,0 +1,21 @@
+filename = 'herdspanic-neoforge-1.1.0+26.3.jar'
+name = 'HerdsPanic'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '26.3' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.1.0+26.3-neoforge'
+
+[download]
+hash = '8f0c352d943a50839f4db33c271da00dbd19f941cd8daa968c1541add5b9daab19eff3951d4daeb1ec51c134e68e61c6708d5933dc0d7dd23aceb78162af9e72'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/U64ZYLjC/versions/b46aMNnK/herdspanic-neoforge-1.1.0%2B26.3.jar'
+
+[update.modrinth]
+mod-id = 'U64ZYLjC'
+version = 'b46aMNnK'
+
+[[x-prismlauncher-dependencies]]
+addonId = '9s6osm5g'
+type = 'REQUIRED'
