@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "enabled": true,
+  "smoothPause": true,
+  "rainLowPass": true,
+  "backgroundCutoffHz": 5200,
+  "materialCutoffHz": 8000,
+  "volume": 1.0,
+  "rain": {
+    "enabled": true,
+    "boatImpacts": true,
+    "volume": 1.0,
+    "radius": 12,
+    "verticalRange": 16,
+    "scanIntervalTicks": 4,
+    "scanBudget": 64,
+    "maxActiveSounds": 8,
+    "debugLogging": false,
+    "debugParticles": false,
+    "overrides": [],
+    "materials": {
+      "stone": {
+        "enabled": true,
+        "volume": 1.0,
+        "triggerProbability": 0.35,
+        "attemptIntervalTicks": 10,
+        "exclude": []
+      },
+      "wood": {
+        "enabled": true,
+        "volume": 1.0,
+        "triggerProbability": 0.35,
+        "attemptIntervalTicks": 10,
+        "exclude": []
+      },
+      "bamboo": {
+        "enabled": true,
+        "volume": 1.0,
+        "triggerProbability": 0.35,
+        "attemptIntervalTicks": 10,
+        "exclude": []
+      },
+      "metal": {
+        "enabled": true,
+        "volume": 1.0,
+        "triggerProbability": 0.35,
+        "attemptIntervalTicks": 10,
+        "exclude": []
+      },
+      "glass": {
+        "enabled": true,
+        "volume": 1.0,
+        "triggerProbability": 0.35,
+        "attemptIntervalTicks": 10,
+        "exclude": []
+      },
+      "ceramic": {
+        "enabled": true,
+        "volume": 1.0,
+        "triggerProbability": 0.35,
+        "attemptIntervalTicks": 10,
+        "exclude": []
+      },
+      "foliage": {
+        "enabled": true,
+        "volume": 1.0,
+        "triggerProbability": 0.35,
+        "attemptIntervalTicks": 10,
+        "exclude": []
+      },
+      "ground": {
+        "enabled": true,
+        "volume": 1.0,
+        "triggerProbability": 0.35,
+        "attemptIntervalTicks": 10,
+        "exclude": []
+      },
+      "granular": {
+        "enabled": true,
+        "volume": 1.0,
+        "triggerProbability": 0.35,
+        "attemptIntervalTicks": 10,
+        "exclude": []
+      },
+      "aquatic_plant": {
+        "enabled": true,
+        "volume": 1.0,
+        "triggerProbability": 0.35,
+        "attemptIntervalTicks": 10,
+        "exclude": []
+      },
+      "water": {
+        "enabled": true,
+        "volume": 1.0,
+        "triggerProbability": 0.35,
+        "attemptIntervalTicks": 10,
+        "exclude": []
+      },
+      "soft": {
+        "enabled": true,
+        "volume": 1.0,
+        "triggerProbability": 0.35,
+        "attemptIntervalTicks": 10,
+        "exclude": []
+      }
+    },
+    "plantDrips": {
+      "enabled": true,
+      "volume": 1.0,
+      "triggerProbability": 0.25,
+      "attemptIntervalTicks": 40,
+      "exclude": []
+    }
+  },
+  "weather": {
+    "rain": {
+      "enabled": true,
+      "volume": 1.0
+    },
+    "thunder": {
+      "maxConcurrent": 10,
+      "enabled": false,
+      "volume": 1.0
+    }
+  }
+}
