@@ -6,7 +6,23 @@
 
 ### Phones:
 
-- 
+- To setup the phone first right click it in your hand to activate it and then you can right click it to open it
+
+- To connect to a network open device settings -> scan on the top -> toggle on automatic selection
+
+- To start a new message privately click on the icon on the bottom and then click on another person in the messages app
+
+- To message the whole server click on group chat
+
+- To call someone click on their name in the phone app
+
+- There are more apps to install as well in the store app that can download in the background while you have service such as maps, an instagram clone, speedtest, cellular diagnostic info, a calculator, and snake
+
+- Instagram functions pretty similar to the normal app where you can post, comment, and like posts using their respective buttons
+
+- The maps app is able to be moved around and you can create places with the + button and can open places by clicking them
+
+- The camera app works by pointing and left clicking to take a picture with photos automatically going into the gallery app
 
 ### Horses: 
 
@@ -34,7 +50,7 @@
 
 ### Balancing
 
-- Minecarts and ladder climbing are faster, use them!
+- Ladder climbing is faster.
 
 - Mobs have been rebalanced: Zombies move faster, skeletons have less health, and the creaking is significantly more dangerous.
 
@@ -47,6 +63,8 @@
 - You can dump your inventory into a chest with the move all button (up arrow), or by pressing "Shift+R".
 
 ### Misc.
+
+- Right click to harvest crops. Right click with a hoe to harvest them in a radius.
 
 - Sealed spaces trap heat. This can be used with a glass roof to make a greenhouse with which you can grow crops in winter.
 
