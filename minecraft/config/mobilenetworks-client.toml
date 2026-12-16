@@ -1,0 +1,6 @@
+#Phone interface language: AUTO follows Minecraft.
+#Spanish variants use Spanish; all other languages use British English.
+#Allowed Values: AUTO, ENGLISH, SPANISH
+language = "AUTO"
+#Show the 4.5.0 antenna migration notice when joining a world or server.
+antennaMigrationNotice = false
