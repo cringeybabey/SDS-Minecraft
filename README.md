@@ -12,6 +12,8 @@
 
 ### Combat:
 
+- Critical hits are now a feature exclusive to axes.
+
 - Bows, crossbows, and shields can be plated with netherrite. This doesn't affect their stats other than their durability.
 
 - Bows have a "perfect shot" window, which will deal a critical hit if you time it right (notice the experience bar while firing).
