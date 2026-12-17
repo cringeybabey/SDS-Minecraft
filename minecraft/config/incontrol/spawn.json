@@ -79,13 +79,13 @@
     "mob": "minecraft:zombie_horse",
     "when": "onjoin",
     "result": "default",
-    "speedmultiply": 1.25
+    "speedmultiply": 1.5
   },
   {
     "mob": "minecraft:horse",
     "when": "onjoin",
     "result": "default",
-    "speedmultiply": 3.25
+    "speedmultiply": 1.5
   },
   {
     "mob": "minecraft:creaking",
