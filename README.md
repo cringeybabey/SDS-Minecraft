@@ -1,14 +1,5 @@
 # SDS-Minecraft
 
-### For Shaders:
-
-There's currently an incompatibility between Voxy and Iris, so you will have to choose between shaders and high render distance. If you want to use shaders, do the following:
-
-1. Navigate to the minecraft/mods/ folder of your minecraft instance.
-2. Rename "voxygen-26.3-3.0.0.jar" to "voxygen-26.3-3.0.0.jar.disabled"
-3. Rename "voxy-0.2.21-beta.jar" to "voxy-0.2.21-beta.jar.disabled"
-4. Rename "iris-fabric-1.12.3+mc26.3.jar.disabled" to "iris-fabric-1.12.3+mc26.3.jar"
-
 ### Horses: 
 
 - Horses are faster and generally less annoying
