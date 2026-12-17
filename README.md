@@ -12,7 +12,9 @@
 
 ### Combat:
 
-- Critical hits are now a feature exclusive to axes.
+- Jumping critical hits are now a feature exclusive to axes.
+
+- You can put looting on axes.
 
 - Bows, crossbows, and shields can be plated with netherrite. This doesn't affect their stats other than their durability.
 
