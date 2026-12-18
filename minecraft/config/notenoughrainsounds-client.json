@@ -114,7 +114,7 @@
   },
   "weather": {
     "rain": {
-      "enabled": true,
+      "enabled": false,
       "volume": 1.0
     },
     "thunder": {
