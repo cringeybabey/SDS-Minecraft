@@ -6,6 +6,8 @@
 
 ### Phones:
 
+![The crafting recipe for a phone is glass in the middle, redstone on the top middle and bottom middle, and 3 iron on the left and right side, ](readme_images/phone_recipe.png)
+
 - To setup the phone first right click it in your hand to activate it and then you can right click it to open it
 
 - To connect to a network open device settings -> scan on the top -> toggle on automatic selection
@@ -29,6 +31,8 @@
 - Horses are faster and generally less annoying
 
 - Craft copper horns to call your horse to wherever you are.
+
+![The crafting recipe for a copper horn is a horn in the top left corner, with copper ingots below, above, and to the right of the horn.](readme_images/copper_horn_recipe.png)
 
 - Look at a horse with a carrot out to see its stats.
 
@@ -105,6 +109,8 @@
 - check out other enchant mods
 
 - better days mob speed
+
+- there's no way for people to know when the day is moving forward
 
 ## VanillaTweaks reference:
 
